@@ -47,8 +47,8 @@ GENRES = [
 # Addon manifest
 MANIFEST = {
     "id": "community.movieleaks.v4",
-    "version": "4.0.0",
-    "name": "Movie Leaks Catalog",
+    "version": "1.0.0",
+    "name": "Movie Leaks",
     "description": "HD Movies — Latest Releases from r/movieleaks",
     "logo": "https://i.imgur.com/hovSkIN.png",
     "resources": ["catalog", "meta"],
@@ -105,7 +105,7 @@ HTML_CONFIGURE = r"""<!DOCTYPE html>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MovieLeaks Catalog - Configuration</title>
+    <title>Movie Leaks - Configuration</title>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -300,7 +300,7 @@ HTML_CONFIGURE = r"""<!DOCTYPE html>
 <body>
     <div class="container">
         <img class="logo" src="https://i.imgur.com/hovSkIN.png" alt="MovieLeaks Logo">
-        <h1>MovieLeaks Catalog</h1>
+        <h1>Movie Leaks</h1>
         <p class="subtitle">Latest releases and leaks directly from r/movieleaks. Lightweight, fast, and secure.</p>
         
         <div class="form-group">
@@ -323,7 +323,7 @@ HTML_CONFIGURE = r"""<!DOCTYPE html>
         </div>
         
         <div class="footer">
-            MovieLeaks Addon v4.0.0 | <a href="https://github.com/Zerr0-C00L/MovieLeaks-Issues/issues" target="_blank">Report Bug</a>
+            Movie Leaks Addon v1.0.0 | <a href="https://github.com/Zerr0-C00L/MovieLeaks-Issues/issues" target="_blank">Report Bug</a>
         </div>
     </div>
 
