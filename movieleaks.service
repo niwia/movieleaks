@@ -1,0 +1,19 @@
+[Unit]
+Description=MovieLeaks Stremio Addon Server
+After=network.target
+
+[Service]
+Type=simple
+User=lbttabt
+Group=lbttabt
+WorkingDirectory=/home/lbttabt/movieleaks
+Environment=MOVIELEAKS_PORT=7000
+ExecStart=/usr/bin/python3 /home/lbttabt/movieleaks/server.py
+Restart=on-failure
+RestartSec=5
+# Resource constraints
+MemoryHigh=40M
+MemoryMax=50M
+
+[Install]
+WantedBy=multi-user.target
