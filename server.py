@@ -87,6 +87,10 @@ MANIFEST = {
         "configurationRequired": False,
     },
     "idPrefixes": ["tt"],
+    "stremioAddonsConfig": {
+        "issuer": "https://stremio-addons.net",
+        "signature": "eyJhbGciOiJkaXIiLCJlbmMiOiJBMTI4Q0JDLUhTMjU2In0..a6wKwmnOzPj4HfFyB8Y6SQ.Pb2wFQDMuBDGSYFeagkAb55u1Z6lE8xmKO6RHYYOucJwXFXJ5Pw7u3MozCDtpxFLuGY_qUjfU_7vbwbJi12TvkJFemmiQ1ogV_om_g9sm-DyFM9CjmF4HvWHavAGB8Z6.JJiGCpj6FED2ZZqNAs2tCQ"
+    }
 }
 
 # Logging
