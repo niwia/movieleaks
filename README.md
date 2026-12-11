@@ -1,21 +1,36 @@
-# MovieLeaks Catalog Addon
+# MovieLeaks Stremio Addon (AWS Amplify + GitHub Actions)
 
-A lightweight Stremio catalog addon that scrapes r/movieleaks for movie releases and enriches them using Cinemeta.
+Serverless Stremio addon for `r/movieleaks` designed to run on the **AWS Amplify Basic ($0/month)** plan with **GitHub Actions** handling the 2-hour scrape.
 
-## Features
-- Real-time catalog of movie releases and leaks.
-- Automatically caches data in a local SQLite database (trimmed to the latest 50 entries).
-- Zero external Python dependencies (pure stdlib).
-- Served efficiently using Caddy and systemd.
-- Configurable option for Rating Poster DB (RPDB).
+## Setup Steps
 
-## Installation
-The addon configuration page is available at:
-https://steamddon.dedyn.io/movieleaks/configure
+### 1. Push to GitHub
+Create a new GitHub repository (public or private—public is easiest for `MOVIES_DATA_URL`) and push this folder:
+```bash
+git init
+git add .
+git commit -m "Initial MovieLeaks Amplify migration"
+git branch -M main
+git remote add origin https://github.com/<YOUR_USER>/<YOUR_REPO>.git
+git push -u origin main
+```
 
-## Donations
-If you find this addon useful, consider supporting the developer:
-https://ko-fi.com/badniwia
+### 2. Add GitHub Secrets (for the 2-hour scraper)
+In your GitHub repo go to **Settings → Secrets and variables → Actions → New repository secret** and add:
+- `REDDIT_CLIENT_ID`
+- `REDDIT_CLIENT_SECRET`
+- `REDDIT_USER_AGENT` *(optional)*
 
-## License
-MIT
+Test it manually under **Actions → Scrape r/movieleaks → Run workflow**.
+
+### 3. Deploy to AWS Amplify
+1. Open **AWS Amplify Console** → **Create new app** → **GitHub** → select your repo & `main` branch.
+2. Amplify will auto-detect `amplify.yml` and Next.js SSR.
+3. Under **Hosting → Environment variables**, add:
+   - `MOVIES_DATA_URL` = `https://raw.githubusercontent.com/niwia/movieleaks/main/data/movies.json`
+   *(This lets Amplify fetch fresh movies every 20 minutes without needing a rebuild!)*
+4. **Important (to save Amplify build minutes):**
+   In **App settings → Build settings → Edit**, or **Branch settings**, disable auto-build on `data/movies.json` commits (or rely on `[skip ci]` in `.github/workflows/scrape.yml`, which Amplify respects).
+5. Deploy! Once live, your Stremio addon URL is:
+   - Configure page: `https://<your-amplify-domain>/configure`
+   - Manifest: `https://<your-amplify-domain>/manifest.json`

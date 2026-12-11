@@ -1,0 +1,1268 @@
+{
+  "updated_at": "2026-12-11T20:05:02.556550+00:00",
+  "movies": [
+    {
+      "imdb_id": "tt38973703",
+      "title": "Proxies",
+      "year": 2026,
+      "poster": "https://live.metahub.space/poster/small/tt38973703/img",
+      "background": "https://live.metahub.space/background/medium/tt38973703/img",
+      "genres": [
+        "Thriller"
+      ],
+      "rating": null,
+      "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+      "runtime": "126 min",
+      "cast_list": [
+        "Eduard Fern\u00e1ndez",
+        "Mario Casas",
+        "Blanca Su\u00e1rez"
+      ],
+      "director": [
+        "Oriol Paulo"
+      ],
+      "published_at": "2026-12-11T17:29:22+00:00",
+      "discovered_at": "2026-12-11 18:00:02",
+      "updated_at": "2026-12-11 18:00:02"
+    },
+    {
+      "imdb_id": "tt36957857",
+      "title": "Jean-Michel Basquiat",
+      "year": 2026,
+      "poster": "https://live.metahub.space/poster/small/tt36957857/img",
+      "background": "https://live.metahub.space/background/medium/tt36957857/img",
+      "genres": [
+        "Documentary"
+      ],
+      "rating": 8.0,
+      "description": "Never-before-seen artwork, rare footage and intimate interviews with loved ones explore legendary artist Jean-Michel Basquiat's humanity beyond his work.",
+      "runtime": "95 min",
+      "cast_list": [
+        "Jean-Michel Basquiat",
+        "Lisane Basquiat"
+      ],
+      "director": [
+        "Quinn Wilson",
+        "Viridiana Lieberman"
+      ],
+      "published_at": "2026-12-11T15:13:58+00:00",
+      "discovered_at": "2026-12-11 16:00:06",
+      "updated_at": "2026-12-11 16:00:06"
+    },
+    {
+      "imdb_id": "tt27672817",
+      "title": "In Waves",
+      "year": 2026,
+      "poster": "https://live.metahub.space/poster/small/tt27672817/img",
+      "background": "https://live.metahub.space/background/medium/tt27672817/img",
+      "genres": [
+        "Animation",
+        "Romance",
+        "Drama"
+      ],
+      "rating": 7.3,
+      "description": "In Los Angeles, shy teenager AJ meets Kristen, who lives for surfing; he loves skateboarding and drawing. They fall madly in love, and a happy future seems within reach. But everything changes when Kristen faces a sudden illness. Together, they face adversity, driven by the strength of their love, their friends, and their newly shared passion for surfing and the ocean.",
+      "runtime": "91 min",
+      "cast_list": [
+        "Rio Vega",
+        "Lyna Khoudri",
+        "Paul Kircher"
+      ],
+      "director": [
+        "Phuong Mai Nguyen"
+      ],
+      "published_at": "2026-12-11T10:38:15+00:00",
+      "discovered_at": "2026-12-11 12:00:04",
+      "updated_at": "2026-12-11 12:00:04"
+    },
+    {
+      "imdb_id": "tt36119435",
+      "title": "Red Snow",
+      "year": 2026,
+      "poster": "https://live.metahub.space/poster/small/tt36119435/img",
+      "background": "https://live.metahub.space/background/medium/tt36119435/img",
+      "genres": [
+        "Horror",
+        "Comedy"
+      ],
+      "rating": 6.0,
+      "description": "In Finland, sixteen-year-old emo teen Johanna dreams of a glittering Twilight vampire prince. What she gets instead is Martti \u2014 a balding, beer-bellied 49-year-old bloodsucker who slips into a Santa suit to gain entry to homes and devour entire families. When Johanna crosses paths with Martti on Christmas Eve, she thinks her dark fairy tale has come true. But instead of eternal romance, she finds herself trapped in a bloody and horrific nightmare of aging masculine toxicity, family trauma, and festive slaughter. By morning, the snow will turn red.",
+      "runtime": "92 min",
+      "cast_list": [
+        "Hannu-Pekka Bj\u00f6rkman",
+        "Anni Iikkanen",
+        "Tommi Korpela"
+      ],
+      "director": [
+        "Ilja Rautsi"
+      ],
+      "published_at": "2026-12-11T10:08:20+00:00",
+      "discovered_at": "2026-12-11 12:00:05",
+      "updated_at": "2026-12-11 12:00:05"
+    },
+    {
+      "imdb_id": "tt22477012",
+      "title": "Tight Lettuce",
+      "year": 2026,
+      "poster": "https://live.metahub.space/poster/small/tt22477012/img",
+      "background": "https://live.metahub.space/background/medium/tt22477012/img",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "rating": 8.3,
+      "description": "A son films his father's addiction, hoping to document his recovery; but as he sacrifices everything to save him, he must decide how much he'll lose for someone who may not want saving.",
+      "runtime": "96 min",
+      "cast_list": [
+        "Dakota Daulby",
+        "Emmanuel Bilodeau",
+        "Christie Burke"
+      ],
+      "director": [
+        "Harrison Houde"
+      ],
+      "published_at": "2026-12-11T09:07:15+00:00",
+      "discovered_at": "2026-12-11 10:00:07",
+      "updated_at": "2026-12-11 10:00:07"
+    },
+    {
+      "imdb_id": "tt37593192",
+      "title": "Bad Day",
+      "year": 2026,
+      "poster": "https://live.metahub.space/poster/small/tt37593192/img",
+      "background": "https://live.metahub.space/background/medium/tt37593192/img",
+      "genres": [
+        "Comedy",
+        "Action"
+      ],
+      "rating": null,
+      "description": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+      "runtime": "100 min",
+      "cast_list": [
+        "Cameron Diaz",
+        "Ed O'Neill",
+        "Danielle Brooks"
+      ],
+      "director": [
+        "Jake Szymanski"
+      ],
+      "published_at": "2026-12-11T08:40:41+00:00",
+      "discovered_at": "2026-12-11 10:00:07",
+      "updated_at": "2026-12-11 10:00:07"
+    },
+    {
+      "imdb_id": "tt38884015",
+      "title": "Steckerlfischfiasko",
+      "year": 2026,
+      "poster": "https://live.metahub.space/poster/small/tt38884015/img",
+      "background": "https://live.metahub.space/background/medium/tt38884015/img",
+      "genres": [
+        "Comedy",
+        "Crime"
+      ],
+      "rating": 6.6,
+      "description": "Franz Eberhofer and Rudi Birkenberger's next case takes them to Niederkaltenkirchen's new golf course. The two detectives promptly get caught up in a full-blown family feud between two folk festival clans.",
+      "runtime": "99 min",
+      "cast_list": [
+        "Sebastian Bezzel",
+        "Simon Schwarz",
+        "Lisa Maria Potthoff"
+      ],
+      "director": [
+        "Ed Herzog"
+      ],
+      "published_at": "2026-12-10T22:53:06+00:00",
+      "discovered_at": "2026-12-11 00:00:05",
+      "updated_at": "2026-12-11 00:00:05"
+    },
+    {
+      "imdb_id": "tt38807532",
+      "title": "Batman: Knightfall Part 2: Knightquest",
+      "year": 2026,
+      "poster": "https://live.metahub.space/poster/small/tt38807532/img",
+      "background": "https://live.metahub.space/background/medium/tt38807532/img",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "rating": null,
+      "description": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
+      "runtime": "76 min",
+      "cast_list": [
+        "Anson Mount",
+        "Michael Mando",
+        "Pablo Schreiber"
+      ],
+      "director": [
+        "Jeff Wamester"
+      ],
+      "published_at": "2026-12-10T20:10:51+00:00",
+      "discovered_at": "2026-12-10 22:00:06",
+      "updated_at": "2026-12-10 22:00:06"
+    },
+    {
+      "imdb_id": "tt42690877",
+      "title": "Death Before Dawn",
+      "year": 2026,
+      "poster": "https://live.metahub.space/poster/small/tt42690877/img",
+      "background": "https://live.metahub.space/background/medium/tt42690877/img",
+      "genres": [
+        "Action",
+        "Horror"
+      ],
+      "rating": 9.0,
+      "description": "When creatures from a failed experiment interrupt the torture of CIA Agent Whitlock, she's forced to run a gauntlet of horrors to get back to her family alive.",
+      "runtime": "90 min",
+      "cast_list": [
+        "Rachel G. Whittle",
+        "Tom Zembrod",
+        "Adeleine Whittle"
+      ],
+      "director": [
+        "Matthew Garvin"
+      ],
+      "published_at": "2026-12-10T06:42:25+00:00",
+      "discovered_at": "2026-12-10 08:00:06",
+      "updated_at": "2026-12-10 08:00:06"
+    },
+    {
+      "imdb_id": "tt44766123",
+      "title": "Naza",
+      "year": 2026,
+      "poster": "https://images.metahub.space/poster/small/tt44766123/img",
+      "background": "https://images.metahub.space/background/medium/tt44766123/img",
+      "genres": [
+        "Documentary",
+        "War"
+      ],
+      "rating": 7.9,
+      "description": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
+      "runtime": "77 min",
+      "cast_list": [
+        "Yuval Abraham"
+      ],
+      "director": [
+        "Yuval Abraham",
+        "Rachel Szor"
+      ],
+      "published_at": "2026-12-09T13:24:55+00:00",
+      "discovered_at": "2026-12-09 14:00:05",
+      "updated_at": "2026-12-09 14:00:05"
+    },
+    {
+      "imdb_id": "tt39196981",
+      "title": "Chronovisor",
+      "year": 2026,
+      "poster": "https://live.metahub.space/poster/small/tt39196981/img",
+      "background": "https://live.metahub.space/background/medium/tt39196981/img",
+      "genres": [
+        "Mystery",
+        "Science Fiction",
+        "Thriller"
+      ],
+      "rating": 7.1,
+      "description": "A French academic is seduced into a world of untold histories in her scholarly quest to uncover the mystery of a history-capturing camera-like machine created by clandestine Benedictine monks.",
+      "runtime": "99 min",
+      "cast_list": [
+        "Anne Laure Sellier",
+        "Nicholas Tebben",
+        "Nicole Dombrowski Risser"
+      ],
+      "director": [
+        "Kevin Walker",
+        "Jack Auen"
+      ],
+      "published_at": "2026-12-09T11:51:56+00:00",
+      "discovered_at": "2026-12-09 12:00:07",
+      "updated_at": "2026-12-09 12:00:07"
+    },
+    {
+      "imdb_id": "tt10098420",
+      "title": "Drummer Boy",
+      "year": 2026,
+      "poster": "https://live.metahub.space/poster/small/tt10098420/img",
+      "background": "https://live.metahub.space/background/medium/tt10098420/img",
+      "genres": [
+        "War",
+        "Romance",
+        "Music"
+      ],
+      "rating": 7.7,
+      "description": "As America\u2019s fight for independence begins, a young drummer boy, an enslaved woman, and a divided family search for freedom. Through battle and loss, music carries hope in a deeply human story of faith and forgiveness.",
+      "runtime": "129 min",
+      "cast_list": [
+        "Joel David Smallbone",
+        "Lucas Leach",
+        "India Brown"
+      ],
+      "director": [
+        "Ben Smallbone",
+        "Joel David Smallbone"
+      ],
+      "published_at": "2026-12-08T08:44:20+00:00",
+      "discovered_at": "2026-12-08 10:00:05",
+      "updated_at": "2026-12-08 10:00:05"
+    },
+    {
+      "imdb_id": "tt35866986",
+      "title": "How to Rob a Bank",
+      "year": 2026,
+      "poster": "https://images.metahub.space/poster/small/tt35866986/img",
+      "background": "https://images.metahub.space/background/medium/tt35866986/img",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "rating": null,
+      "description": "Bank robbers are posting their heists on social media, causing police to chase them.",
+      "runtime": "122 min",
+      "cast_list": [
+        "Nicholas Hoult",
+        "Tati Gabrielle",
+        "John C. Reilly"
+      ],
+      "director": [
+        "David Leitch"
+      ],
+      "published_at": "2026-12-08T05:29:48+00:00",
+      "discovered_at": "2026-12-08 06:00:05",
+      "updated_at": "2026-12-08 06:00:05"
+    },
+    {
+      "imdb_id": "tt36870674",
+      "title": "A Simple Soldier",
+      "year": 2025,
+      "poster": "https://live.metahub.space/poster/small/tt36870674/img",
+      "background": "https://live.metahub.space/background/medium/tt36870674/img",
+      "genres": [
+        "Documentary",
+        "War"
+      ],
+      "rating": 8.1,
+      "description": "Award-winning Ukrainian filmmaker and cinematographer Artem Ryzhykov transforms into a hardened professional soldier as he navigates the confusion, chaos, heartache and reality of modern warfare.",
+      "runtime": "96 min",
+      "cast_list": [],
+      "director": [
+        "Artem Ryzhykov",
+        "Juan Camilo Cruz"
+      ],
+      "published_at": "2026-12-07T21:07:09+00:00",
+      "discovered_at": "2026-12-07 22:00:06",
+      "updated_at": "2026-12-07 22:00:06"
+    },
+    {
+      "imdb_id": "tt14371256",
+      "title": "Klara and the Sun",
+      "year": 2026,
+      "poster": "https://live.metahub.space/poster/small/tt14371256/img",
+      "background": "https://live.metahub.space/background/medium/tt14371256/img",
+      "genres": [
+        "Science Fiction",
+        "Drama"
+      ],
+      "rating": 6.4,
+      "description": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
+      "runtime": "116 min",
+      "cast_list": [
+        "Jenna Ortega",
+        "Amy Adams",
+        "Mia Tharia"
+      ],
+      "director": [
+        "Taika Waititi"
+      ],
+      "published_at": "2026-12-07T12:51:58+00:00",
+      "discovered_at": "2026-12-07 14:00:05",
+      "updated_at": "2026-12-07 14:00:05"
+    },
+    {
+      "imdb_id": "tt35340614",
+      "title": "The Blue Trail",
+      "year": 2025,
+      "poster": "https://images.metahub.space/poster/small/tt35340614/img",
+      "background": "https://images.metahub.space/background/medium/tt35340614/img",
+      "genres": [
+        "Drama",
+        "Sci-Fi"
+      ],
+      "rating": 7.0,
+      "description": "To maximize economic productivity, the Brazilian government orders elderly people to move to remote housing colonies. A 77-year-old woman refuses and embarks on a journey through the Amazon that will change her destiny forever.",
+      "runtime": "86 min",
+      "cast_list": [
+        "Denise Weinberg",
+        "Rodrigo Santoro",
+        "Miriam Socarras"
+      ],
+      "director": [
+        "Gabriel Mascaro"
+      ],
+      "published_at": "2026-12-07T12:45:08+00:00",
+      "discovered_at": "2026-12-07 14:00:06",
+      "updated_at": "2026-12-07 14:00:06"
+    },
+    {
+      "imdb_id": "tt2056785",
+      "title": "Wildwood",
+      "year": 2026,
+      "poster": "https://images.metahub.space/poster/small/tt2056785/img",
+      "background": "https://images.metahub.space/background/medium/tt2056785/img",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "rating": 8.7,
+      "description": "The adventures of Prue McKeel as she sets off to the forests outside Portland to find her kidnapped brother.",
+      "runtime": "132 min",
+      "cast_list": [
+        "Peyton Elizabeth Lee",
+        "Jacob Tremblay",
+        "Carey Mulligan"
+      ],
+      "director": [
+        "Travis Knight"
+      ],
+      "published_at": "2026-12-07T12:05:40+00:00",
+      "discovered_at": "2026-12-07 14:00:07",
+      "updated_at": "2026-12-07 14:00:07"
+    },
+    {
+      "imdb_id": "tt19499670",
+      "title": "Merry Christmas Aubrey Flint",
+      "year": 2026,
+      "poster": "https://live.metahub.space/poster/small/tt19499670/img",
+      "background": "https://live.metahub.space/background/medium/tt19499670/img",
+      "genres": [
+        "Comedy"
+      ],
+      "rating": 7.3,
+      "description": "An amateur production of A Christmas Carol at a retirement home is reluctantly directed by reclusive man on community service.",
+      "runtime": "98 min",
+      "cast_list": [
+        "John Bradley",
+        "Celia Imrie",
+        "Sophia Di Martino"
+      ],
+      "director": [
+        "Jack Spring"
+      ],
+      "published_at": "2026-12-05T22:31:33+00:00",
+      "discovered_at": "2026-12-06 00:00:05",
+      "updated_at": "2026-12-06 00:00:05"
+    },
+    {
+      "imdb_id": "tt48503221",
+      "title": "Diary of a Wimpy Kid Christmas: The Getaway",
+      "year": 2026,
+      "poster": "https://live.metahub.space/poster/small/tt48503221/img",
+      "background": "https://live.metahub.space/background/medium/tt48503221/img",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "rating": null,
+      "description": "With the stress of the holidays fast approaching, the Heffley family\u2014to Greg's dismay\u2014makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it's cracked up to be.",
+      "runtime": "90 min",
+      "cast_list": [
+        "Jacob Isaac Peterson",
+        "Chris Diamantopoulos",
+        "Erica Cerra"
+      ],
+      "director": [
+        "Matt Danner"
+      ],
+      "published_at": "2026-12-04T15:37:12+00:00",
+      "discovered_at": "2026-12-04 16:00:05",
+      "updated_at": "2026-12-04 16:00:05"
+    },
+    {
+      "imdb_id": "tt23130254",
+      "title": "Long Day's Journey into Night",
+      "year": 2026,
+      "poster": "https://live.metahub.space/poster/small/tt23130254/img",
+      "background": "https://live.metahub.space/background/medium/tt23130254/img",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 6.9,
+      "description": "Over the course of a day, a married couple, Mary and James Tyrone, and their two sons, Jamie and Edmund, grapple with Mary's morphine addiction and confront each other over the past in a series of emotionally tense and volatile exchanges.",
+      "runtime": "109 min",
+      "cast_list": [
+        "Jessica Lange",
+        "Ed Harris",
+        "Ben Foster"
+      ],
+      "director": [
+        "Jonathan Kent"
+      ],
+      "published_at": "2026-12-04T11:20:28+00:00",
+      "discovered_at": "2026-12-04 12:00:06",
+      "updated_at": "2026-12-04 12:00:06"
+    },
+    {
+      "imdb_id": "tt27808561",
+      "title": "The Designer",
+      "year": 2026,
+      "poster": "https://live.metahub.space/poster/small/tt27808561/img",
+      "background": "https://live.metahub.space/background/medium/tt27808561/img",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "rating": null,
+      "description": "Gerry's need for an identity pushes her to join the massive multi-level marketing company, Kismetta, opening her up to a world of chaos that succumbs her to her own delusional reality.",
+      "runtime": "105 min",
+      "cast_list": [
+        "Katherine Waddell",
+        "Gina Gershon",
+        "Ethan Slater"
+      ],
+      "director": [
+        "Em Johnson"
+      ],
+      "published_at": "2026-12-04T05:41:35+00:00",
+      "discovered_at": "2026-12-04 06:00:05",
+      "updated_at": "2026-12-04 06:00:05"
+    },
+    {
+      "imdb_id": "tt27733119",
+      "title": "DreamQuil",
+      "year": 2026,
+      "poster": "https://live.metahub.space/poster/small/tt27733119/img",
+      "background": "https://live.metahub.space/background/medium/tt27733119/img",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Science Fiction",
+        "Thriller"
+      ],
+      "rating": 5.0,
+      "description": "In a near future where poor air quality forces people into virtual lives, a dissatisfied mother joins a digital wellness retreat, only to return home and discover that a robotic replacement has taken her place, leading to a sinister mystery.",
+      "runtime": "89 min",
+      "cast_list": [
+        "Elizabeth Banks",
+        "Juliette Lewis",
+        "Kathryn Newton"
+      ],
+      "director": [
+        "Alex Prager"
+      ],
+      "published_at": "2026-12-04T04:05:54+00:00",
+      "discovered_at": "2026-12-04 06:00:07",
+      "updated_at": "2026-12-04 06:00:07"
+    },
+    {
+      "imdb_id": "tt34382912",
+      "title": "The Gallerist",
+      "year": 2026,
+      "poster": "https://live.metahub.space/poster/small/tt34382912/img",
+      "background": "https://live.metahub.space/background/medium/tt34382912/img",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "rating": 4.5,
+      "description": "Set against the glittering excess of Art Basel Miami, a desperate gallery owner conspires to pass off an accidental corpse as the centerpiece of her debut show.",
+      "runtime": "90 min",
+      "cast_list": [
+        "Natalie Portman",
+        "Jenna Ortega",
+        "Zach Galifianakis"
+      ],
+      "director": [
+        "Cathy Yan"
+      ],
+      "published_at": "2026-12-03T23:47:17+00:00",
+      "discovered_at": "2026-12-04 00:00:03",
+      "updated_at": "2026-12-04 00:00:03"
+    },
+    {
+      "imdb_id": "tt35511966",
+      "title": "La bola negra",
+      "year": 2026,
+      "poster": "https://images.metahub.space/poster/small/tt35511966/img",
+      "background": "https://images.metahub.space/background/medium/tt35511966/img",
+      "genres": [
+        "Drama",
+        "History",
+        "Musical"
+      ],
+      "rating": 7.0,
+      "description": "Explores what it means to be gay throughout different eras, focusing on \"three existences\" that are connected through themes of sexuality, desire, pain, and inheritance.",
+      "runtime": "159 min",
+      "cast_list": [
+        "Pen\u00e9lope Cruz",
+        "Glenn Close",
+        "Miguel Bernardeau"
+      ],
+      "director": [
+        "Javier Ambrossi",
+        "Javier Calvo"
+      ],
+      "published_at": "2026-12-02T14:32:13+00:00",
+      "discovered_at": "2026-12-07 16:00:06",
+      "updated_at": "2026-12-07 16:00:06"
+    },
+    {
+      "imdb_id": "tt42588704",
+      "title": "Christmas at the Kringles",
+      "year": 2026,
+      "poster": "https://live.metahub.space/poster/small/tt42588704/img",
+      "background": "https://live.metahub.space/background/medium/tt42588704/img",
+      "genres": [
+        "Action",
+        "Horror",
+        "Comedy"
+      ],
+      "rating": 4.2,
+      "description": "After moving to a quiet suburban neighborhood, the Seversons meet the Kringles, a family that celebrates Christmas year-round. When Mark, the father, discovers the Kringles' sinister yuletide intentions, he teams up with a badass Santa in a high-stakes, action-packed fight to save his family.",
+      "runtime": "100 min",
+      "cast_list": [
+        "Ron Livingston",
+        "Rachel Bilson",
+        "Rob Riggle"
+      ],
+      "director": [
+        "Kevin Lewis"
+      ],
+      "published_at": "2026-12-02T10:34:51+00:00",
+      "discovered_at": "2026-12-02 12:00:03",
+      "updated_at": "2026-12-02 12:00:03"
+    },
+    {
+      "imdb_id": "tt16995302",
+      "title": "The Man with the Bag",
+      "year": 2026,
+      "poster": "https://live.metahub.space/poster/small/tt16995302/img",
+      "background": "https://live.metahub.space/background/medium/tt16995302/img",
+      "genres": [
+        "Fantasy",
+        "Comedy",
+        "Family",
+        "Action"
+      ],
+      "rating": null,
+      "description": "After Santa\u2019s magic bag is stolen, he turns to his naughty list to find Vance, a thief, to help him get it back. Along with his daughter, Santa, and a group of misfits, Vance will have to pull off the greatest heist of his life to save Christmas.",
+      "runtime": null,
+      "cast_list": [
+        "Arnold Schwarzenegger",
+        "Alan Ritchson",
+        "Awkwafina"
+      ],
+      "director": [
+        "Adam Shankman"
+      ],
+      "published_at": "2026-12-02T10:33:26+00:00",
+      "discovered_at": "2026-12-02 12:00:04",
+      "updated_at": "2026-12-02 12:00:04"
+    },
+    {
+      "imdb_id": "tt34691287",
+      "title": "In a Holidaze",
+      "year": 2026,
+      "poster": "https://live.metahub.space/poster/small/tt34691287/img",
+      "background": "https://live.metahub.space/background/medium/tt34691287/img",
+      "genres": [
+        "Science Fiction",
+        "Romance",
+        "Comedy"
+      ],
+      "rating": null,
+      "description": "After making a romantic mistake of epic proportions, an aimless twentysomething finds herself trapped in a holiday time-loop, forced to relive the same Christmas at her family\u2019s cabin until she discovers what truly makes her happy.",
+      "runtime": "107 min",
+      "cast_list": [
+        "Maddie Ziegler",
+        "Rob Lowe",
+        "Graham Phillips"
+      ],
+      "director": [
+        "Tiffany Paulsen"
+      ],
+      "published_at": "2026-12-02T10:32:33+00:00",
+      "discovered_at": "2026-12-02 12:00:05",
+      "updated_at": "2026-12-02 12:00:05"
+    },
+    {
+      "imdb_id": "tt14538056",
+      "title": "The Night Driver",
+      "year": 2026,
+      "poster": "https://live.metahub.space/poster/small/tt14538056/img",
+      "background": "https://live.metahub.space/background/medium/tt14538056/img",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "rating": 7.9,
+      "description": "Traveling salesman is desperate to return home after surviving a run-in with a psychotic killer, only to be stalked relentlessly by him across the country and framed for several murders along the way. Kirk plays Max, a struggling single Mom bartender with a dark past who has a brief encounter with the salesman which changes her life forever.",
+      "runtime": null,
+      "cast_list": [
+        "Josh Lucas",
+        "Alyssa Milano",
+        "David Arquette"
+      ],
+      "director": [
+        "Jeremy Weiss"
+      ],
+      "published_at": "2026-12-01T14:49:53+00:00",
+      "discovered_at": "2026-12-01 16:00:06",
+      "updated_at": "2026-12-01 16:00:06"
+    },
+    {
+      "imdb_id": "tt37304295",
+      "title": "Fatherland",
+      "year": 2026,
+      "poster": "https://live.metahub.space/poster/small/tt37304295/img",
+      "background": "https://live.metahub.space/background/medium/tt37304295/img",
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "rating": 7.4,
+      "description": "In\u00a01949,\u00a0German\u00a0writer Thomas Mann\u00a0and\u00a0his daughter Erika embark on a road trip across a Germany in ruins,\u00a0from\u00a0US-dominated Frankfurt to Soviet-controlled Weimar.",
+      "runtime": "82 min",
+      "cast_list": [
+        "Sandra H\u00fcller",
+        "Hanns Zischler",
+        "August Diehl"
+      ],
+      "director": [
+        "Pawe\u0142 Pawlikowski"
+      ],
+      "published_at": "2026-12-01T10:57:06+00:00",
+      "discovered_at": "2026-12-01 12:00:04",
+      "updated_at": "2026-12-01 12:00:04"
+    },
+    {
+      "imdb_id": "tt31456607",
+      "title": "Trust Me, I'm a Doctor",
+      "year": 2026,
+      "poster": "https://live.metahub.space/poster/small/tt31456607/img",
+      "background": "https://live.metahub.space/background/medium/tt31456607/img",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "rating": 7.6,
+      "description": "The life of Dr. Sandeep Kapoor was turned upside down when he's implicated in the wrongful death trial of one-time Playboy centerfold Anna Nicole Smith.",
+      "runtime": "111 min",
+      "cast_list": [
+        "Kal Penn",
+        "Linda Hamilton",
+        "Abbie Cornish"
+      ],
+      "director": [
+        "Thane Economou"
+      ],
+      "published_at": "2026-12-01T05:25:46+00:00",
+      "discovered_at": "2026-12-01 06:00:05",
+      "updated_at": "2026-12-01 06:00:05"
+    },
+    {
+      "imdb_id": "tt42643242",
+      "title": "The Influencer Project",
+      "year": 2026,
+      "poster": "https://live.metahub.space/poster/small/tt42643242/img",
+      "background": "https://live.metahub.space/background/medium/tt42643242/img",
+      "genres": [
+        "Horror"
+      ],
+      "rating": 4.7,
+      "description": "Influencer Chiara King travels to Copenhagen with a documentary crew promising an unfiltered look behind the glamorous business of online fame. But as the cameras and her devoted fans follow her every move, someone else is watching too. When an obsessive stalker begins closing in, the documentary mutates into something far more terrifying, blurring the line between content and evidence, follower and predator, fact and fiction.",
+      "runtime": "95 min",
+      "cast_list": [
+        "Chiara King",
+        "Luca Storm",
+        "Mike Nybroe"
+      ],
+      "director": [
+        "Mike Nybroe"
+      ],
+      "published_at": "2026-11-30T15:04:11+00:00",
+      "discovered_at": "2026-11-30 16:00:05",
+      "updated_at": "2026-11-30 16:00:05"
+    },
+    {
+      "imdb_id": "tt28535715",
+      "title": "Whalefall",
+      "year": 2026,
+      "poster": "https://images.metahub.space/poster/small/tt28535715/img",
+      "background": "https://images.metahub.space/background/medium/tt28535715/img",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Horror"
+      ],
+      "rating": null,
+      "description": "Follows a scuba diver who, while looking for his father's remains, is swallowed by an 80-foot, 60-ton sperm whale and has just one hour to get out before his oxygen runs out.",
+      "runtime": "106 min",
+      "cast_list": [
+        "Josh Brolin",
+        "Elisabeth Shue",
+        "Emily Rudd"
+      ],
+      "director": [
+        "Brian Duffield"
+      ],
+      "published_at": "2026-11-30T11:32:55+00:00",
+      "discovered_at": "2026-11-30 12:00:04",
+      "updated_at": "2026-11-30 12:00:04"
+    },
+    {
+      "imdb_id": "tt31952617",
+      "title": "This Is How the World Ends",
+      "year": 2026,
+      "poster": "https://live.metahub.space/poster/small/tt31952617/img",
+      "background": "https://live.metahub.space/background/medium/tt31952617/img",
+      "genres": [
+        "Science Fiction"
+      ],
+      "rating": null,
+      "description": "When a war breaks out between humanity and the AI Machine States, the world is thrown into a state of confusion.",
+      "runtime": "90 min",
+      "cast_list": [
+        "Frances Sholto-Douglas",
+        "Sean Cameron Michael",
+        "Ryan Kruger"
+      ],
+      "director": [
+        "Robert dos Santos"
+      ],
+      "published_at": "2026-11-29T13:41:38+00:00",
+      "discovered_at": "2026-11-29 14:00:05",
+      "updated_at": "2026-11-29 14:00:05"
+    },
+    {
+      "imdb_id": "tt14119302",
+      "title": "Hot Spot",
+      "year": 2026,
+      "poster": "https://images.metahub.space/poster/small/tt14119302/img",
+      "background": "https://images.metahub.space/background/medium/tt14119302/img",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "rating": 4.6,
+      "description": "As a private eye investigates a murder in a future world of sentient A.I., his identity and marriage suffer a hypnotic meltdown.",
+      "runtime": "101 min",
+      "cast_list": [
+        "Andrzej Konopka",
+        "Noomi Rapace",
+        "Reika Kirishima"
+      ],
+      "director": [
+        "Agnieszka Smoczynska"
+      ],
+      "published_at": "2026-11-28T20:23:35+00:00",
+      "discovered_at": "2026-11-28 22:00:05",
+      "updated_at": "2026-11-28 22:00:05"
+    },
+    {
+      "imdb_id": "tt34890576",
+      "title": "Clayface",
+      "year": 2026,
+      "poster": "https://images.metahub.space/poster/small/tt34890576/img",
+      "background": "https://images.metahub.space/background/medium/tt34890576/img",
+      "genres": [
+        "Horror",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "rating": 7.5,
+      "description": "Rising Hollywood star Matt Hagen descends into a horrifying revenge-filled monster when scientific ambition strips him of his identity and humanity.",
+      "runtime": "109 min",
+      "cast_list": [
+        "Tom Rhys Harries",
+        "Tim Faraday",
+        "Naomi Todd"
+      ],
+      "director": [
+        "James Watkins"
+      ],
+      "published_at": "2026-11-28T17:58:26+00:00",
+      "discovered_at": "2026-11-28 18:00:04",
+      "updated_at": "2026-11-28 18:00:04"
+    },
+    {
+      "imdb_id": "tt33382323",
+      "title": "The Holy Boy",
+      "year": 2025,
+      "poster": "https://live.metahub.space/poster/small/tt33382323/img",
+      "background": "https://live.metahub.space/background/medium/tt33382323/img",
+      "genres": [
+        "Thriller",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 6.5,
+      "description": "A PE teacher moves to a isolated mountain village where the people appear to live in unshakeable serenity, but soon stumbles across a disturbing ritual. Once a week, the locals are freed of their pain by a lonely boy born with the power to heal one's soul just by hugging them. Trying to rescue him from this madness, the man unleashes his dark side.",
+      "runtime": "122 min",
+      "cast_list": [
+        "Michele Riondino",
+        "Giulio Feltri",
+        "Paolo Pierobon"
+      ],
+      "director": [
+        "Paolo Strippoli"
+      ],
+      "published_at": "2026-11-28T11:29:58+00:00",
+      "discovered_at": "2026-11-28 12:00:04",
+      "updated_at": "2026-11-28 12:00:04"
+    },
+    {
+      "imdb_id": "tt37232950",
+      "title": "Dasher",
+      "year": 2026,
+      "poster": "https://live.metahub.space/poster/small/tt37232950/img",
+      "background": "https://live.metahub.space/background/medium/tt37232950/img",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy",
+        "Family"
+      ],
+      "rating": null,
+      "description": "Dasher is a 2026 Disney Jr. holiday special that tells the origin story of Santa's reindeer, focusing on a brave little doe named Dasher who escapes a traveling circus, helps Santa's sleigh, and eventually joins his team of reindeer.",
+      "runtime": "44 min",
+      "cast_list": [
+        "Vera Deodato",
+        "Maurice Dean Wint",
+        "Geoffrey Pounsett"
+      ],
+      "director": [
+        "Damien O'Connor"
+      ],
+      "published_at": "2026-11-28T11:27:08+00:00",
+      "discovered_at": "2026-11-28 12:00:04",
+      "updated_at": "2026-11-28 12:00:04"
+    },
+    {
+      "imdb_id": "tt34268352",
+      "title": "The Ghost and The Gun",
+      "year": 2026,
+      "poster": "https://live.metahub.space/poster/small/tt34268352/img",
+      "background": "https://live.metahub.space/background/medium/tt34268352/img",
+      "genres": [
+        "Action",
+        "Drama",
+        "History",
+        "War"
+      ],
+      "rating": null,
+      "description": "In 1948 Malaya, WWII vets Iz and Abe face vengeful ex-ally Chin Liu, who betrayed them during the war and now leads terrorists to their village. Haunted by past trauma, Iz must confront both his demons and Chin Liu's deadly advance.",
+      "runtime": "110 min",
+      "cast_list": [
+        "Hazman Al-Idrus",
+        "Asmara Abigail",
+        "Fabian Loo"
+      ],
+      "director": [
+        "Anshul Tiwari"
+      ],
+      "published_at": "2026-11-28T08:56:17+00:00",
+      "discovered_at": "2026-11-28 10:00:06",
+      "updated_at": "2026-11-28 10:00:06"
+    },
+    {
+      "imdb_id": "tt37267166",
+      "title": "The Hunchback: Soul of Paris",
+      "year": 2026,
+      "poster": "https://live.metahub.space/poster/small/tt37267166/img",
+      "background": "https://live.metahub.space/background/medium/tt37267166/img",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "rating": null,
+      "description": "As cholera threatens to ravage the city of Paris in 1830, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
+      "runtime": null,
+      "cast_list": [
+        "Vincent Cassel",
+        "Karim Leklou",
+        "Daphn\u00e9 Patakia"
+      ],
+      "director": [
+        "Jean-Fran\u00e7ois Richet"
+      ],
+      "published_at": "2026-11-27T11:09:00+00:00",
+      "discovered_at": "2026-11-27 12:00:04",
+      "updated_at": "2026-11-27 12:00:04"
+    },
+    {
+      "imdb_id": "tt36823912",
+      "title": "The Child",
+      "year": 2026,
+      "poster": "https://live.metahub.space/poster/small/tt36823912/img",
+      "background": "https://live.metahub.space/background/medium/tt36823912/img",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 6.2,
+      "description": "The story of Mariaje and Nicasio, the mother and grandfather of one of the children who died in a gas explosion in a town in the Basque Country in October 1980. On a journey marked by unexpected emotions, Mariaje and Nicasio search for - and find - their own unique way to overcome their loss.",
+      "runtime": null,
+      "cast_list": [
+        "Bel\u00e9n Cuesta",
+        "Karra Elejalde",
+        "Pep Ambr\u00f2s"
+      ],
+      "director": [
+        "Mariano Barroso"
+      ],
+      "published_at": "2026-11-27T11:07:53+00:00",
+      "discovered_at": "2026-11-27 12:00:05",
+      "updated_at": "2026-11-27 12:00:05"
+    },
+    {
+      "imdb_id": "tt27419420",
+      "title": "Street Fighter",
+      "year": 2026,
+      "poster": "https://images.metahub.space/poster/small/tt27419420/img",
+      "background": "https://images.metahub.space/background/medium/tt27419420/img",
+      "genres": [
+        "Action"
+      ],
+      "rating": 6.2,
+      "description": "Street Fighters Ryu and Ken reunite when Chun-Li recruits them for the World Warrior Tournament. As they face a hidden conspiracy, they must confront each other and their past-or face destruction.",
+      "runtime": "120 min",
+      "cast_list": [
+        "Noah Centineo",
+        "Andrew Koji",
+        "Callina Liang"
+      ],
+      "director": [
+        "Kitao Sakurai"
+      ],
+      "published_at": "2026-11-26T19:01:21+00:00",
+      "discovered_at": "2026-12-01 18:00:05",
+      "updated_at": "2026-12-01 18:00:05"
+    },
+    {
+      "imdb_id": "tt40311603",
+      "title": "Ghosts: The Possession of Button House",
+      "year": 2026,
+      "poster": "https://images.metahub.space/poster/small/tt40311603/img",
+      "background": "https://images.metahub.space/background/medium/tt40311603/img",
+      "genres": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "rating": null,
+      "description": "",
+      "runtime": "97 min",
+      "cast_list": [
+        "Lolly Adefope",
+        "Sidhant Anand",
+        "Mathew Baynton"
+      ],
+      "director": [
+        "Simon Hynd"
+      ],
+      "published_at": "2026-11-26T04:44:28+00:00",
+      "discovered_at": "2026-11-27 09:27:00",
+      "updated_at": "2026-11-27 09:27:00"
+    },
+    {
+      "imdb_id": "tt35667902",
+      "title": "The Weed Eaters",
+      "year": 2026,
+      "poster": "https://live.metahub.space/poster/small/tt35667902/img",
+      "background": "https://live.metahub.space/background/medium/tt35667902/img",
+      "genres": [
+        "Horror",
+        "Comedy"
+      ],
+      "rating": 5.2,
+      "description": "When a group of friends accidentally commits murder after smoking abandoned marijuana in remote New Zealand, the drug's cannibalistic side effects force them to keep smoking to devour the evidence, triggering a paranoid struggle for survival as their food supply dwindles.",
+      "runtime": "81 min",
+      "cast_list": [
+        "Alice May Connolly",
+        "Finnius Teppett",
+        "Annabel Kean"
+      ],
+      "director": [
+        "Callum Devlin"
+      ],
+      "published_at": "2026-11-26T04:33:51+00:00",
+      "discovered_at": "2026-11-27 09:27:01",
+      "updated_at": "2026-11-27 09:27:01"
+    },
+    {
+      "imdb_id": "tt39461889",
+      "title": "The Slightest Touch",
+      "year": 2026,
+      "poster": "https://live.metahub.space/poster/small/tt39461889/img",
+      "background": "https://live.metahub.space/background/medium/tt39461889/img",
+      "genres": [
+        "Documentary"
+      ],
+      "rating": 8.1,
+      "description": "Emma Fogarty lives with Epidermolysis Bullosa, a rare and extremely painful genetic condition that leaves her skin so fragile it blisters and tears at the slightest touch. As she turns 40, the age doctors predicted she would never reach, she takes up an offer from her long-time friend, Colin Farrell, to complete the Dublin Marathon together, with Farrell pushing her wheelchair for the final few miles.",
+      "runtime": "102 min",
+      "cast_list": [
+        "Emma Fogarty",
+        "Colin Farrell"
+      ],
+      "director": [
+        "Rachel Fleit"
+      ],
+      "published_at": "2026-11-26T04:20:53+00:00",
+      "discovered_at": "2026-11-27 09:27:02",
+      "updated_at": "2026-11-27 09:27:02"
+    },
+    {
+      "imdb_id": "tt36867663",
+      "title": "Big Girls Don't Cry",
+      "year": 2026,
+      "poster": "https://live.metahub.space/poster/small/tt36867663/img",
+      "background": "https://live.metahub.space/background/medium/tt36867663/img",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 7.1,
+      "description": "Over one transformative summer in rural New Zealand in 2006, 14-year-old Sid discovers desire, identity, and the internet as she imitates the people she longs to be loved by.",
+      "runtime": "100 min",
+      "cast_list": [
+        "Ani Palmer",
+        "Rain Spencer",
+        "Noah Taylor"
+      ],
+      "director": [
+        "Paloma Schneideman"
+      ],
+      "published_at": "2026-11-25T20:45:20+00:00",
+      "discovered_at": "2026-11-27 09:27:03",
+      "updated_at": "2026-11-27 09:27:03"
+    },
+    {
+      "imdb_id": "tt36413910",
+      "title": "The Mosquito Bowl",
+      "year": 2026,
+      "poster": "https://images.metahub.space/poster/small/tt36413910/img",
+      "background": "https://images.metahub.space/background/medium/tt36413910/img",
+      "genres": [
+        "Drama",
+        "History",
+        "War"
+      ],
+      "rating": null,
+      "description": "After Pearl Harbor, four star college footballers join the Marines. Before facing Okinawa's invasion, they participate in a historic game with legendary players - for many, their final match.",
+      "runtime": "128 min",
+      "cast_list": [
+        "Nicholas Galitzine",
+        "Bill Skarsg\u00e5rd",
+        "Ray Nicholson"
+      ],
+      "director": [
+        "Peter Berg"
+      ],
+      "published_at": "2026-11-25T09:58:28+00:00",
+      "discovered_at": "2026-11-27 09:27:03",
+      "updated_at": "2026-11-27 09:27:03"
+    },
+    {
+      "imdb_id": "tt32213169",
+      "title": "Way of the Warrior Kid",
+      "year": 2026,
+      "poster": "https://images.metahub.space/poster/small/tt32213169/img",
+      "background": "https://images.metahub.space/background/medium/tt32213169/img",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "rating": null,
+      "description": "A self-doubting kid who gets bullied learns to find his inner warrior with the help of his uncle, an elite Navy SEAL, who uses his training to guide the youth over the summer.",
+      "runtime": "106 min",
+      "cast_list": [
+        "Chris Pratt",
+        "Linda Cardellini",
+        "Jude Hill"
+      ],
+      "director": [
+        "McG"
+      ],
+      "published_at": "2026-11-25T05:23:19+00:00",
+      "discovered_at": "2026-11-27 09:27:04",
+      "updated_at": "2026-11-27 09:27:04"
+    },
+    {
+      "imdb_id": "tt6688234",
+      "title": "Love and Cameras in America",
+      "year": 2009,
+      "poster": "https://live.metahub.space/poster/small/tt6688234/img",
+      "background": "https://live.metahub.space/background/medium/tt6688234/img",
+      "genres": [
+        "Documentary",
+        "Comedy"
+      ],
+      "rating": 5.6,
+      "description": "What happens when a man with virtually no experience making movies and no interest in politics is sent to make a documentary about the 2008 United States presidential election? For better or for worse, Halifax-based comedian Nathan Fielder is going to find out. What follows is one man's odyssey through the USA. Attending political rallies, conducting man-on-the-street interviews and leading focus group sessions, Nathan fumbles his way straight into the hearts and minds of the average American.",
+      "runtime": "47 min",
+      "cast_list": [
+        "Nathan Fielder",
+        "John Schmitt"
+      ],
+      "director": [
+        "Nathan Fielder"
+      ],
+      "published_at": "2026-11-24T10:40:41+00:00",
+      "discovered_at": "2026-11-27 09:27:05",
+      "updated_at": "2026-11-27 09:27:05"
+    },
+    {
+      "imdb_id": "tt9213874",
+      "title": "Breeder",
+      "year": 2026,
+      "poster": "https://images.metahub.space/poster/small/tt9213874/img",
+      "background": "https://images.metahub.space/background/medium/tt9213874/img",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "rating": null,
+      "description": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there's a catch.",
+      "runtime": "97 min",
+      "cast_list": [
+        "Daniel Doheny",
+        "Dot-Marie Jones",
+        "Maddie Phillips"
+      ],
+      "director": [
+        "Alex Goyette"
+      ],
+      "published_at": "2026-11-24T04:59:27+00:00",
+      "discovered_at": "2026-11-27 09:27:05",
+      "updated_at": "2026-11-27 09:27:05"
+    },
+    {
+      "imdb_id": "tt29611136",
+      "title": "Wicker",
+      "year": 2026,
+      "poster": "https://images.metahub.space/poster/small/tt29611136/img",
+      "background": "https://images.metahub.space/background/medium/tt29611136/img",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 7.4,
+      "description": "An ostracized fisherwoman commissions the local basketmaker to weave her a husband, but when her wicker creation proves unexpectedly extraordinary, his presence ignites jealousy and upheaval that threatens their quiet village.",
+      "runtime": "105 min",
+      "cast_list": [
+        "Olivia Colman",
+        "Alexander Skarsg\u00e5rd",
+        "Elizabeth Debicki"
+      ],
+      "director": [
+        "Alex Huston Fischer",
+        "Eleanor Wilson"
+      ],
+      "published_at": "2026-11-24T04:37:03+00:00",
+      "discovered_at": "2026-11-27 09:27:06",
+      "updated_at": "2026-11-27 09:27:06"
+    }
+  ]
+}
