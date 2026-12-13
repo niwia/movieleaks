@@ -1,0 +1,183 @@
+{
+  "updated_at": "2026-12-13T09:46:48.140050+00:00",
+  "weeks": [
+    "Week of December 4, 2026",
+    "Week of November 27, 2026",
+    "Week of November 20, 2026",
+    "Week of November 13, 2026",
+    "Week of November 6, 2026"
+  ],
+  "shows_by_week": {
+    "Week of December 4, 2026": [
+      {
+        "show_title": "The Lowdown",
+        "imdb_id": "tt31289994",
+        "network": "FX",
+        "mentions": 17,
+        "rank": 1
+      },
+      {
+        "show_title": "Bad Monkey",
+        "imdb_id": "tt15203646",
+        "network": "Apple TV",
+        "mentions": 14,
+        "rank": 2
+      },
+      {
+        "show_title": "Blade Runner 2099",
+        "imdb_id": "tt18224594",
+        "network": "Prime Video",
+        "mentions": 11,
+        "rank": 3
+      },
+      {
+        "show_title": "The Devil's Hour",
+        "imdb_id": "tt14379784",
+        "network": "Prime Video",
+        "mentions": 10,
+        "rank": 4
+      },
+      {
+        "show_title": "The Body",
+        "imdb_id": "tt8014982",
+        "network": "Netflix",
+        "mentions": 10,
+        "rank": 5
+      }
+    ],
+    "Week of November 27, 2026": [
+      {
+        "show_title": "The Lord of the Rings: The Rings of Power",
+        "imdb_id": "tt7631058",
+        "network": "Prime Video",
+        "mentions": 18,
+        "rank": 1
+      },
+      {
+        "show_title": "Blade Runner 2099",
+        "imdb_id": "tt18224594",
+        "network": "Prime Video",
+        "mentions": 17,
+        "rank": 2
+      },
+      {
+        "show_title": "The Body",
+        "imdb_id": "tt8014982",
+        "network": "Netflix",
+        "mentions": 12,
+        "rank": 3
+      },
+      {
+        "show_title": "Nocturne",
+        "imdb_id": "tt26598805",
+        "network": "Apple TV",
+        "mentions": 12,
+        "rank": 4
+      },
+      {
+        "show_title": "Yaga",
+        "imdb_id": "tt39980704",
+        "network": "Crave",
+        "mentions": 11,
+        "rank": 5
+      },
+      {
+        "show_title": "Rivals",
+        "imdb_id": "tt21906238",
+        "network": "Disney+",
+        "mentions": 10,
+        "rank": 6
+      }
+    ],
+    "Week of November 20, 2026": [
+      {
+        "show_title": "The Body",
+        "imdb_id": "tt8014982",
+        "network": "Netflix",
+        "mentions": 20,
+        "rank": 1
+      },
+      {
+        "show_title": "The Lord of the Rings: The Rings of Power",
+        "imdb_id": "tt7631058",
+        "network": "Prime Video",
+        "mentions": 13,
+        "rank": 2
+      },
+      {
+        "show_title": "The Diplomat",
+        "imdb_id": "tt17491088",
+        "network": "Netflix",
+        "mentions": 12,
+        "rank": 3
+      },
+      {
+        "show_title": "Phony",
+        "imdb_id": "tt21952924",
+        "network": "Hulu",
+        "mentions": 10,
+        "rank": 4
+      }
+    ],
+    "Week of November 13, 2026": [
+      {
+        "show_title": "The Lord of the Rings: The Rings of Power",
+        "imdb_id": "tt7631058",
+        "network": "Prime Video",
+        "mentions": 14,
+        "rank": 1
+      },
+      {
+        "show_title": "MobLand",
+        "imdb_id": "tt31510819",
+        "network": "Paramount+",
+        "mentions": 12,
+        "rank": 2
+      },
+      {
+        "show_title": "Slow Horses",
+        "imdb_id": "tt5875444",
+        "network": "Apple TV",
+        "mentions": 12,
+        "rank": 3
+      },
+      {
+        "show_title": "Dark Matter",
+        "imdb_id": "tt19231492",
+        "network": "Apple TV",
+        "mentions": 12,
+        "rank": 4
+      },
+      {
+        "show_title": "Dexter: Resurrection",
+        "imdb_id": "tt33043892",
+        "network": "Paramount+",
+        "mentions": 10,
+        "rank": 5
+      }
+    ],
+    "Week of November 6, 2026": [
+      {
+        "show_title": "The Lord of the Rings: The Rings of Power",
+        "imdb_id": "tt7631058",
+        "network": "Prime Video",
+        "mentions": 12,
+        "rank": 1
+      },
+      {
+        "show_title": "The Diplomat",
+        "imdb_id": "tt17491088",
+        "network": "Netflix",
+        "mentions": 10,
+        "rank": 2
+      },
+      {
+        "show_title": "Nocturne",
+        "imdb_id": "tt26598805",
+        "network": "Apple TV",
+        "mentions": 10,
+        "rank": 3
+      }
+    ]
+  }
+}

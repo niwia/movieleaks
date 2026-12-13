@@ -10,6 +10,11 @@ import {
   loadMovies,
   parseConfig,
 } from "@/lib/movieleaks";
+import {
+  handleRedditWeeklyCatalog,
+  handleRedditWeeklyManifest,
+  loadRedditWeekly,
+} from "@/lib/redditweekly";
 
 const CORS_HEADERS = {
   "Access-Control-Allow-Origin": "*",
@@ -40,7 +45,29 @@ export async function OPTIONS() {
 
 export async function GET(request: NextRequest) {
   try {
-    const { config, cleanPath } = parseConfig(request.nextUrl.pathname);
+    const rawPath = request.nextUrl.pathname;
+
+    // Subpath routing for Reddit Weekly TV addon (/redditweekly/...)
+    if (rawPath === "/redditweekly" || rawPath.startsWith("/redditweekly/")) {
+      const rwPath = rawPath.slice("/redditweekly".length) || "/";
+      if (rwPath === "/manifest.json") {
+        const data = await loadRedditWeekly();
+        return jsonResponse(handleRedditWeeklyManifest(data));
+      }
+      if (rwPath === "/catalog/series/reddit_weekly.json") {
+        const data = await loadRedditWeekly();
+        return jsonResponse(handleRedditWeeklyCatalog(data, null));
+      }
+      const rwGenreMatch = rwPath.match(/^\/catalog\/series\/reddit_weekly\/genre=(.+)\.json$/);
+      if (rwGenreMatch) {
+        const data = await loadRedditWeekly();
+        const weekTitle = decodeURIComponent(rwGenreMatch[1]);
+        return jsonResponse(handleRedditWeeklyCatalog(data, weekTitle));
+      }
+      return jsonResponse({ error: "Not found" }, 404);
+    }
+
+    const { config, cleanPath } = parseConfig(rawPath);
 
     if (ROUTE_CONFIGURE.test(cleanPath)) {
       return new NextResponse(HTML_CONFIGURE, {
