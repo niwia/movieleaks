@@ -45,7 +45,7 @@ export async function loadRedditWeekly(): Promise<RedditWeeklyPayload> {
 export function handleRedditWeeklyManifest(data: RedditWeeklyPayload) {
   return {
     id: "org.reddit.weekly.tv.mentions",
-    version: "1.0.0",
+    version: "1.1.0",
     name: "Reddit Weekly",
     description: "Weekly catalogs of the most discussed television series on r/television.",
     resources: ["catalog"],

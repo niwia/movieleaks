@@ -30,7 +30,7 @@ export const GENRES = [
 
 export const MANIFEST = {
   id: "community.movieleaks.v4",
-  version: "1.0.0",
+  version: "1.1.0",
   name: "Movie Leaks",
   description: "HD Movies — Latest Releases from r/movieleaks",
   logo: "https://i.imgur.com/hovSkIN.png",
