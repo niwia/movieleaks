@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-12-11T20:05:02.556550+00:00",
+  "updated_at": "2026-12-14T08:48:15.369317+00:00",
   "movies": [
+    {
+      "imdb_id": "tt9219630",
+      "title": "November 1963",
+      "year": "2026",
+      "poster": "https://live.metahub.space/poster/small/tt9219630/img",
+      "background": "https://live.metahub.space/background/medium/tt9219630/img",
+      "genres": [
+        "Crime",
+        "Thriller",
+        "Drama"
+      ],
+      "rating": 6.3,
+      "description": "Prior to the election of John F. Kennedy in 1960, his father Joe Kennedy asked for a favor from mob boss Sam Giancana and the Chicago Outfit to ensure a win for the younger Kennedy. However, during the presidency, the national organized crime syndicate came under heavy fire from Attorney General Bobby Kennedy. The mob answered this perceived betrayal with the ultimate revenge: the assassination of the 35th President of the United States on November 22, 1963. The events are depicted through the perspective of Sam Giancana's brother, Pepe, who was present during the critical planning stages, detailing the intricate circumstances and the mob's direct involvement in setting up the assassination.",
+      "runtime": "120 min",
+      "cast_list": [
+        "John Travolta",
+        "Robert Carlyle",
+        "Dermot Mulroney"
+      ],
+      "director": [
+        "Roland Joffé"
+      ],
+      "published_at": "2026-12-13T19:49:57+00:00",
+      "discovered_at": "2026-12-14T08:48:14.916771+00:00"
+    },
     {
       "imdb_id": "tt38973703",
       "title": "Proxies",
@@ -14,9 +39,9 @@
       "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
       "runtime": "126 min",
       "cast_list": [
-        "Eduard Fern\u00e1ndez",
+        "Eduard Fernández",
         "Mario Casas",
-        "Blanca Su\u00e1rez"
+        "Blanca Suárez"
       ],
       "director": [
         "Oriol Paulo"
@@ -86,10 +111,10 @@
         "Comedy"
       ],
       "rating": 6.0,
-      "description": "In Finland, sixteen-year-old emo teen Johanna dreams of a glittering Twilight vampire prince. What she gets instead is Martti \u2014 a balding, beer-bellied 49-year-old bloodsucker who slips into a Santa suit to gain entry to homes and devour entire families. When Johanna crosses paths with Martti on Christmas Eve, she thinks her dark fairy tale has come true. But instead of eternal romance, she finds herself trapped in a bloody and horrific nightmare of aging masculine toxicity, family trauma, and festive slaughter. By morning, the snow will turn red.",
+      "description": "In Finland, sixteen-year-old emo teen Johanna dreams of a glittering Twilight vampire prince. What she gets instead is Martti — a balding, beer-bellied 49-year-old bloodsucker who slips into a Santa suit to gain entry to homes and devour entire families. When Johanna crosses paths with Martti on Christmas Eve, she thinks her dark fairy tale has come true. But instead of eternal romance, she finds herself trapped in a bloody and horrific nightmare of aging masculine toxicity, family trauma, and festive slaughter. By morning, the snow will turn red.",
       "runtime": "92 min",
       "cast_list": [
-        "Hannu-Pekka Bj\u00f6rkman",
+        "Hannu-Pekka Björkman",
         "Anni Iikkanen",
         "Tommi Korpela"
       ],
@@ -289,7 +314,7 @@
         "Music"
       ],
       "rating": 7.7,
-      "description": "As America\u2019s fight for independence begins, a young drummer boy, an enslaved woman, and a divided family search for freedom. Through battle and loss, music carries hope in a deeply human story of faith and forgiveness.",
+      "description": "As America’s fight for independence begins, a young drummer boy, an enslaved woman, and a divided family search for freedom. Through battle and loss, music carries hope in a deeply human story of faith and forgiveness.",
       "runtime": "129 min",
       "cast_list": [
         "Joel David Smallbone",
@@ -464,7 +489,7 @@
         "Family"
       ],
       "rating": null,
-      "description": "With the stress of the holidays fast approaching, the Heffley family\u2014to Greg's dismay\u2014makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it's cracked up to be.",
+      "description": "With the stress of the holidays fast approaching, the Heffley family—to Greg's dismay—makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it's cracked up to be.",
       "runtime": "90 min",
       "cast_list": [
         "Jacob Isaac Peterson",
@@ -594,7 +619,7 @@
       "description": "Explores what it means to be gay throughout different eras, focusing on \"three existences\" that are connected through themes of sexuality, desire, pain, and inheritance.",
       "runtime": "159 min",
       "cast_list": [
-        "Pen\u00e9lope Cruz",
+        "Penélope Cruz",
         "Glenn Close",
         "Miguel Bernardeau"
       ],
@@ -645,7 +670,7 @@
         "Action"
       ],
       "rating": null,
-      "description": "After Santa\u2019s magic bag is stolen, he turns to his naughty list to find Vance, a thief, to help him get it back. Along with his daughter, Santa, and a group of misfits, Vance will have to pull off the greatest heist of his life to save Christmas.",
+      "description": "After Santa’s magic bag is stolen, he turns to his naughty list to find Vance, a thief, to help him get it back. Along with his daughter, Santa, and a group of misfits, Vance will have to pull off the greatest heist of his life to save Christmas.",
       "runtime": null,
       "cast_list": [
         "Arnold Schwarzenegger",
@@ -671,7 +696,7 @@
         "Comedy"
       ],
       "rating": null,
-      "description": "After making a romantic mistake of epic proportions, an aimless twentysomething finds herself trapped in a holiday time-loop, forced to relive the same Christmas at her family\u2019s cabin until she discovers what truly makes her happy.",
+      "description": "After making a romantic mistake of epic proportions, an aimless twentysomething finds herself trapped in a holiday time-loop, forced to relive the same Christmas at her family’s cabin until she discovers what truly makes her happy.",
       "runtime": "107 min",
       "cast_list": [
         "Maddie Ziegler",
@@ -721,15 +746,15 @@
         "History"
       ],
       "rating": 7.4,
-      "description": "In\u00a01949,\u00a0German\u00a0writer Thomas Mann\u00a0and\u00a0his daughter Erika embark on a road trip across a Germany in ruins,\u00a0from\u00a0US-dominated Frankfurt to Soviet-controlled Weimar.",
+      "description": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
       "runtime": "82 min",
       "cast_list": [
-        "Sandra H\u00fcller",
+        "Sandra Hüller",
         "Hanns Zischler",
         "August Diehl"
       ],
       "director": [
-        "Pawe\u0142 Pawlikowski"
+        "Paweł Pawlikowski"
       ],
       "published_at": "2026-12-01T10:57:06+00:00",
       "discovered_at": "2026-12-01 12:00:04",
@@ -982,10 +1007,10 @@
       "cast_list": [
         "Vincent Cassel",
         "Karim Leklou",
-        "Daphn\u00e9 Patakia"
+        "Daphné Patakia"
       ],
       "director": [
-        "Jean-Fran\u00e7ois Richet"
+        "Jean-François Richet"
       ],
       "published_at": "2026-11-27T11:09:00+00:00",
       "discovered_at": "2026-11-27 12:00:04",
@@ -1004,9 +1029,9 @@
       "description": "The story of Mariaje and Nicasio, the mother and grandfather of one of the children who died in a gas explosion in a town in the Basque Country in October 1980. On a journey marked by unexpected emotions, Mariaje and Nicasio search for - and find - their own unique way to overcome their loss.",
       "runtime": null,
       "cast_list": [
-        "Bel\u00e9n Cuesta",
+        "Belén Cuesta",
         "Karra Elejalde",
-        "Pep Ambr\u00f2s"
+        "Pep Ambròs"
       ],
       "director": [
         "Mariano Barroso"
@@ -1152,7 +1177,7 @@
       "runtime": "128 min",
       "cast_list": [
         "Nicholas Galitzine",
-        "Bill Skarsg\u00e5rd",
+        "Bill Skarsgård",
         "Ray Nicholson"
       ],
       "director": [
@@ -1236,33 +1261,6 @@
       "published_at": "2026-11-24T04:59:27+00:00",
       "discovered_at": "2026-11-27 09:27:05",
       "updated_at": "2026-11-27 09:27:05"
-    },
-    {
-      "imdb_id": "tt29611136",
-      "title": "Wicker",
-      "year": 2026,
-      "poster": "https://images.metahub.space/poster/small/tt29611136/img",
-      "background": "https://images.metahub.space/background/medium/tt29611136/img",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Fantasy"
-      ],
-      "rating": 7.4,
-      "description": "An ostracized fisherwoman commissions the local basketmaker to weave her a husband, but when her wicker creation proves unexpectedly extraordinary, his presence ignites jealousy and upheaval that threatens their quiet village.",
-      "runtime": "105 min",
-      "cast_list": [
-        "Olivia Colman",
-        "Alexander Skarsg\u00e5rd",
-        "Elizabeth Debicki"
-      ],
-      "director": [
-        "Alex Huston Fischer",
-        "Eleanor Wilson"
-      ],
-      "published_at": "2026-11-24T04:37:03+00:00",
-      "discovered_at": "2026-11-27 09:27:06",
-      "updated_at": "2026-11-27 09:27:06"
     }
   ]
 }
