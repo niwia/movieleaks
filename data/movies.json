@@ -1,6 +1,154 @@
 {
-  "updated_at": "2026-12-14T08:48:15.369317+00:00",
+  "updated_at": "2026-12-15T07:09:01.303785+00:00",
   "movies": [
+    {
+      "imdb_id": "tt17055444",
+      "title": "Hershey",
+      "year": "2026",
+      "poster": "https://live.metahub.space/poster/small/tt17055444/img",
+      "background": "https://live.metahub.space/background/medium/tt17055444/img",
+      "genres": [
+        "Drama",
+        "History",
+        "Romance"
+      ],
+      "rating": 7.0,
+      "description": "Based on the life of Milton Hershey, founder of the iconic Hershey chocolate company. Milton's grit and determination to conquer the world of candy-making propel him from bankruptcy to monumental success, and the love of his life, Kitty, helps him build a legacy sweeter than any candy bar. But when Kitty falls ill, Milton’s wild optimism teeters on the edge of destruction, and she sparks an even bolder dream: to leave their fortune in the hands of America’s children in need.",
+      "runtime": "110 min",
+      "cast_list": [
+        "Finn Wittrock",
+        "Alexandra Daddario",
+        "Alan Ruck"
+      ],
+      "director": [
+        "Mark Waters"
+      ],
+      "published_at": "2026-12-15T05:48:43+00:00",
+      "discovered_at": "2026-12-15T07:08:57.727201+00:00"
+    },
+    {
+      "imdb_id": "tt34374553",
+      "title": "Victorian Psycho",
+      "year": "2026",
+      "poster": "https://live.metahub.space/poster/small/tt34374553/img",
+      "background": "https://live.metahub.space/background/medium/tt34374553/img",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "rating": 6.3,
+      "description": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be—but the truth may be far more dangerous than they imagine.",
+      "runtime": "102 min",
+      "cast_list": [
+        "Maika Monroe",
+        "Thomasin McKenzie",
+        "Ruth Wilson"
+      ],
+      "director": [
+        "Zachary Wigon"
+      ],
+      "published_at": "2026-12-15T04:51:03+00:00",
+      "discovered_at": "2026-12-15T07:08:57.727201+00:00"
+    },
+    {
+      "imdb_id": "tt36482679",
+      "title": "The Only Living Pickpocket in New York",
+      "year": "2026",
+      "poster": "https://live.metahub.space/poster/small/tt36482679/img",
+      "background": "https://live.metahub.space/background/medium/tt36482679/img",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "rating": 7.3,
+      "description": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
+      "runtime": "88 min",
+      "cast_list": [
+        "John Turturro",
+        "Will Price",
+        "Steve Buscemi"
+      ],
+      "director": [
+        "Noah Segan"
+      ],
+      "published_at": "2026-12-15T04:18:54+00:00",
+      "discovered_at": "2026-12-15T07:08:57.727201+00:00"
+    },
+    {
+      "imdb_id": "tt34385689",
+      "title": "Paper Tiger",
+      "year": "2026",
+      "poster": "https://images.metahub.space/poster/small/tt34385689/img",
+      "background": "https://images.metahub.space/background/medium/tt34385689/img",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "rating": 7.0,
+      "description": "Two brothers pursue the American Dream but get entangled in a dangerous Russian mafia scheme that terrorizes their family, testing their bond as betrayal becomes possible.",
+      "runtime": "115 min",
+      "cast_list": [
+        "Adam Driver",
+        "Scarlett Johansson",
+        "Miles Teller"
+      ],
+      "director": [
+        "James Gray"
+      ],
+      "published_at": "2026-12-15T04:18:03+00:00",
+      "discovered_at": "2026-12-15T07:08:57.727201+00:00"
+    },
+    {
+      "imdb_id": "tt0066993",
+      "title": "The Devils",
+      "year": "1971",
+      "poster": "https://images.metahub.space/poster/small/tt0066993/img",
+      "background": "https://images.metahub.space/background/medium/tt0066993/img",
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "rating": 7.8,
+      "description": "In 17th-century France, Father Urbain Grandier's protection of the city of Loudun from the corrupt Cardinal Richelieu is undermined by a sexually repressed nun's accusation of witchcraft.",
+      "runtime": "112 min",
+      "cast_list": [
+        "Vanessa Redgrave",
+        "Oliver Reed",
+        "Dudley Sutton"
+      ],
+      "director": [
+        "Ken Russell"
+      ],
+      "published_at": "2026-12-15T03:52:51+00:00",
+      "discovered_at": "2026-12-15T07:08:57.727201+00:00"
+    },
+    {
+      "imdb_id": "tt11995650",
+      "title": "I Play Rocky",
+      "year": "2026",
+      "poster": "https://images.metahub.space/poster/small/tt11995650/img",
+      "background": "https://images.metahub.space/background/medium/tt11995650/img",
+      "genres": [
+        "Biography",
+        "Drama"
+      ],
+      "rating": null,
+      "description": "A failing actor writes the ultimate underdog story and must fight for his chance to play the role of a lifetime - Rocky Balboa.",
+      "runtime": "128 min",
+      "cast_list": [
+        "AnnaSophia Robb",
+        "Toby Kebbell",
+        "Matt Dillon"
+      ],
+      "director": [
+        "Peter Farrelly"
+      ],
+      "published_at": "2026-12-15T03:27:42+00:00",
+      "discovered_at": "2026-12-15T07:08:57.727201+00:00"
+    },
     {
       "imdb_id": "tt9219630",
       "title": "November 1963",
@@ -1113,154 +1261,6 @@
       "published_at": "2026-11-26T04:33:51+00:00",
       "discovered_at": "2026-11-27 09:27:01",
       "updated_at": "2026-11-27 09:27:01"
-    },
-    {
-      "imdb_id": "tt39461889",
-      "title": "The Slightest Touch",
-      "year": 2026,
-      "poster": "https://live.metahub.space/poster/small/tt39461889/img",
-      "background": "https://live.metahub.space/background/medium/tt39461889/img",
-      "genres": [
-        "Documentary"
-      ],
-      "rating": 8.1,
-      "description": "Emma Fogarty lives with Epidermolysis Bullosa, a rare and extremely painful genetic condition that leaves her skin so fragile it blisters and tears at the slightest touch. As she turns 40, the age doctors predicted she would never reach, she takes up an offer from her long-time friend, Colin Farrell, to complete the Dublin Marathon together, with Farrell pushing her wheelchair for the final few miles.",
-      "runtime": "102 min",
-      "cast_list": [
-        "Emma Fogarty",
-        "Colin Farrell"
-      ],
-      "director": [
-        "Rachel Fleit"
-      ],
-      "published_at": "2026-11-26T04:20:53+00:00",
-      "discovered_at": "2026-11-27 09:27:02",
-      "updated_at": "2026-11-27 09:27:02"
-    },
-    {
-      "imdb_id": "tt36867663",
-      "title": "Big Girls Don't Cry",
-      "year": 2026,
-      "poster": "https://live.metahub.space/poster/small/tt36867663/img",
-      "background": "https://live.metahub.space/background/medium/tt36867663/img",
-      "genres": [
-        "Drama"
-      ],
-      "rating": 7.1,
-      "description": "Over one transformative summer in rural New Zealand in 2006, 14-year-old Sid discovers desire, identity, and the internet as she imitates the people she longs to be loved by.",
-      "runtime": "100 min",
-      "cast_list": [
-        "Ani Palmer",
-        "Rain Spencer",
-        "Noah Taylor"
-      ],
-      "director": [
-        "Paloma Schneideman"
-      ],
-      "published_at": "2026-11-25T20:45:20+00:00",
-      "discovered_at": "2026-11-27 09:27:03",
-      "updated_at": "2026-11-27 09:27:03"
-    },
-    {
-      "imdb_id": "tt36413910",
-      "title": "The Mosquito Bowl",
-      "year": 2026,
-      "poster": "https://images.metahub.space/poster/small/tt36413910/img",
-      "background": "https://images.metahub.space/background/medium/tt36413910/img",
-      "genres": [
-        "Drama",
-        "History",
-        "War"
-      ],
-      "rating": null,
-      "description": "After Pearl Harbor, four star college footballers join the Marines. Before facing Okinawa's invasion, they participate in a historic game with legendary players - for many, their final match.",
-      "runtime": "128 min",
-      "cast_list": [
-        "Nicholas Galitzine",
-        "Bill Skarsgård",
-        "Ray Nicholson"
-      ],
-      "director": [
-        "Peter Berg"
-      ],
-      "published_at": "2026-11-25T09:58:28+00:00",
-      "discovered_at": "2026-11-27 09:27:03",
-      "updated_at": "2026-11-27 09:27:03"
-    },
-    {
-      "imdb_id": "tt32213169",
-      "title": "Way of the Warrior Kid",
-      "year": 2026,
-      "poster": "https://images.metahub.space/poster/small/tt32213169/img",
-      "background": "https://images.metahub.space/background/medium/tt32213169/img",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Comedy"
-      ],
-      "rating": null,
-      "description": "A self-doubting kid who gets bullied learns to find his inner warrior with the help of his uncle, an elite Navy SEAL, who uses his training to guide the youth over the summer.",
-      "runtime": "106 min",
-      "cast_list": [
-        "Chris Pratt",
-        "Linda Cardellini",
-        "Jude Hill"
-      ],
-      "director": [
-        "McG"
-      ],
-      "published_at": "2026-11-25T05:23:19+00:00",
-      "discovered_at": "2026-11-27 09:27:04",
-      "updated_at": "2026-11-27 09:27:04"
-    },
-    {
-      "imdb_id": "tt6688234",
-      "title": "Love and Cameras in America",
-      "year": 2009,
-      "poster": "https://live.metahub.space/poster/small/tt6688234/img",
-      "background": "https://live.metahub.space/background/medium/tt6688234/img",
-      "genres": [
-        "Documentary",
-        "Comedy"
-      ],
-      "rating": 5.6,
-      "description": "What happens when a man with virtually no experience making movies and no interest in politics is sent to make a documentary about the 2008 United States presidential election? For better or for worse, Halifax-based comedian Nathan Fielder is going to find out. What follows is one man's odyssey through the USA. Attending political rallies, conducting man-on-the-street interviews and leading focus group sessions, Nathan fumbles his way straight into the hearts and minds of the average American.",
-      "runtime": "47 min",
-      "cast_list": [
-        "Nathan Fielder",
-        "John Schmitt"
-      ],
-      "director": [
-        "Nathan Fielder"
-      ],
-      "published_at": "2026-11-24T10:40:41+00:00",
-      "discovered_at": "2026-11-27 09:27:05",
-      "updated_at": "2026-11-27 09:27:05"
-    },
-    {
-      "imdb_id": "tt9213874",
-      "title": "Breeder",
-      "year": 2026,
-      "poster": "https://images.metahub.space/poster/small/tt9213874/img",
-      "background": "https://images.metahub.space/background/medium/tt9213874/img",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "rating": null,
-      "description": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there's a catch.",
-      "runtime": "97 min",
-      "cast_list": [
-        "Daniel Doheny",
-        "Dot-Marie Jones",
-        "Maddie Phillips"
-      ],
-      "director": [
-        "Alex Goyette"
-      ],
-      "published_at": "2026-11-24T04:59:27+00:00",
-      "discovered_at": "2026-11-27 09:27:05",
-      "updated_at": "2026-11-27 09:27:05"
     }
   ]
 }
