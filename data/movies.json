@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-12-16T14:57:00.871934+00:00",
+  "updated_at": "2026-12-16T22:49:00.466460+00:00",
   "movies": [
+    {
+      "imdb_id": "tt27988879",
+      "title": "Ramayana",
+      "year": "2026",
+      "poster": "https://images.metahub.space/poster/small/tt27988879/img",
+      "background": "https://images.metahub.space/background/medium/tt27988879/img",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "rating": null,
+      "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+      "runtime": "195 min",
+      "cast_list": [
+        "Ranbir Kapoor",
+        "Yash",
+        "Sai Pallavi"
+      ],
+      "director": [
+        "Nitesh Tiwari"
+      ],
+      "published_at": "2026-12-16T18:54:09+00:00",
+      "discovered_at": "2026-12-16T22:49:00.024393+00:00"
+    },
     {
       "imdb_id": "tt37263549",
       "title": "Take Me Home",
@@ -1226,33 +1251,6 @@
         "Paolo Strippoli"
       ],
       "published_at": "2026-11-28T11:29:58+00:00",
-      "discovered_at": "2026-11-28 12:00:04",
-      "updated_at": "2026-11-28 12:00:04"
-    },
-    {
-      "imdb_id": "tt37232950",
-      "title": "Dasher",
-      "year": 2026,
-      "poster": "https://live.metahub.space/poster/small/tt37232950/img",
-      "background": "https://live.metahub.space/background/medium/tt37232950/img",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Comedy",
-        "Family"
-      ],
-      "rating": null,
-      "description": "Dasher is a 2026 Disney Jr. holiday special that tells the origin story of Santa's reindeer, focusing on a brave little doe named Dasher who escapes a traveling circus, helps Santa's sleigh, and eventually joins his team of reindeer.",
-      "runtime": "44 min",
-      "cast_list": [
-        "Vera Deodato",
-        "Maurice Dean Wint",
-        "Geoffrey Pounsett"
-      ],
-      "director": [
-        "Damien O'Connor"
-      ],
-      "published_at": "2026-11-28T11:27:08+00:00",
       "discovered_at": "2026-11-28 12:00:04",
       "updated_at": "2026-11-28 12:00:04"
     }
