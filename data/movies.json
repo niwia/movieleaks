@@ -1,6 +1,100 @@
 {
-  "updated_at": "2026-12-16T03:16:44.971264+00:00",
+  "updated_at": "2026-12-16T14:57:00.871934+00:00",
   "movies": [
+    {
+      "imdb_id": "tt37263549",
+      "title": "Take Me Home",
+      "year": "2026",
+      "poster": "https://live.metahub.space/poster/small/tt37263549/img",
+      "background": "https://live.metahub.space/background/medium/tt37263549/img",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 6.9,
+      "description": "Anna, a middle-aged Korean adoptee with a cognitive disability, cares for her aging parents in a fragile balance of meeting one another’s needs. Alongside her sister Emily and her father, they must confront challenging questions about the future, but Anna remains determined to build a life where all of them can thrive.",
+      "runtime": "91 min",
+      "cast_list": [
+        "Anna Sargent",
+        "Ali Ahn",
+        "Victor Slezak"
+      ],
+      "director": [
+        "Liz Sargent"
+      ],
+      "published_at": "2026-12-16T13:30:28+00:00",
+      "discovered_at": "2026-12-16T14:56:58.964364+00:00"
+    },
+    {
+      "imdb_id": "tt39049535",
+      "title": "Crash Land",
+      "year": "2026",
+      "poster": "https://live.metahub.space/poster/small/tt39049535/img",
+      "background": "https://live.metahub.space/background/medium/tt39049535/img",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "rating": 8.0,
+      "description": "Lance, Clay, and Darby have spent their childhoods drinking, wreaking havoc, and filming crude stunts in their small town. Everyone hates them. Wanting to finally prove their lives have meaning, the boys set out to make a “real movie” and in the process are forced to confront emotions and experiences they’ve never considered: love, loss, and ultimately, what it means to grow up.",
+      "runtime": "90 min",
+      "cast_list": [
+        "Gabriel LaBelle",
+        "Finn Wolfhard",
+        "Noah Parker"
+      ],
+      "director": [
+        "Dempsey Bryk"
+      ],
+      "published_at": "2026-12-16T13:27:02+00:00",
+      "discovered_at": "2026-12-16T14:56:58.964364+00:00"
+    },
+    {
+      "imdb_id": "tt38884617",
+      "title": "Give Me Some Sugah",
+      "year": "2026",
+      "poster": "https://live.metahub.space/poster/small/tt38884617/img",
+      "background": "https://live.metahub.space/background/medium/tt38884617/img",
+      "genres": [
+        "Drama"
+      ],
+      "rating": null,
+      "description": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
+      "runtime": null,
+      "cast_list": [
+        "Taraji P. Henson",
+        "Joey Bada$$",
+        "Aunjanue Ellis-Taylor"
+      ],
+      "director": [
+        "Tasha Smith"
+      ],
+      "published_at": "2026-12-16T11:17:33+00:00",
+      "discovered_at": "2026-12-16T14:56:58.964364+00:00"
+    },
+    {
+      "imdb_id": "tt22084616",
+      "title": "Spider-Man: Brand New Day",
+      "year": "2026",
+      "poster": "https://images.metahub.space/poster/small/tt22084616/img",
+      "background": "https://images.metahub.space/background/medium/tt22084616/img",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "rating": 8.0,
+      "description": "A forgotten Peter Parker lives alone as a full-time Spider-Man until mounting pressure triggers a dangerous change and a powerful new enemy emerges.",
+      "runtime": "145 min",
+      "cast_list": [
+        "Tom Holland",
+        "Zendaya",
+        "Mark Ruffalo"
+      ],
+      "director": [
+        "Destin Daniel Cretton"
+      ],
+      "published_at": "2026-12-16T11:16:31+00:00",
+      "discovered_at": "2026-12-16T14:56:58.964364+00:00"
+    },
     {
       "imdb_id": "tt13652154",
       "title": "Mouse",
@@ -1161,106 +1255,6 @@
       "published_at": "2026-11-28T11:27:08+00:00",
       "discovered_at": "2026-11-28 12:00:04",
       "updated_at": "2026-11-28 12:00:04"
-    },
-    {
-      "imdb_id": "tt34268352",
-      "title": "The Ghost and The Gun",
-      "year": 2026,
-      "poster": "https://live.metahub.space/poster/small/tt34268352/img",
-      "background": "https://live.metahub.space/background/medium/tt34268352/img",
-      "genres": [
-        "Action",
-        "Drama",
-        "History",
-        "War"
-      ],
-      "rating": null,
-      "description": "In 1948 Malaya, WWII vets Iz and Abe face vengeful ex-ally Chin Liu, who betrayed them during the war and now leads terrorists to their village. Haunted by past trauma, Iz must confront both his demons and Chin Liu's deadly advance.",
-      "runtime": "110 min",
-      "cast_list": [
-        "Hazman Al-Idrus",
-        "Asmara Abigail",
-        "Fabian Loo"
-      ],
-      "director": [
-        "Anshul Tiwari"
-      ],
-      "published_at": "2026-11-28T08:56:17+00:00",
-      "discovered_at": "2026-11-28 10:00:06",
-      "updated_at": "2026-11-28 10:00:06"
-    },
-    {
-      "imdb_id": "tt37267166",
-      "title": "The Hunchback: Soul of Paris",
-      "year": 2026,
-      "poster": "https://live.metahub.space/poster/small/tt37267166/img",
-      "background": "https://live.metahub.space/background/medium/tt37267166/img",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "rating": null,
-      "description": "As cholera threatens to ravage the city of Paris in 1830, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
-      "runtime": null,
-      "cast_list": [
-        "Vincent Cassel",
-        "Karim Leklou",
-        "Daphné Patakia"
-      ],
-      "director": [
-        "Jean-François Richet"
-      ],
-      "published_at": "2026-11-27T11:09:00+00:00",
-      "discovered_at": "2026-11-27 12:00:04",
-      "updated_at": "2026-11-27 12:00:04"
-    },
-    {
-      "imdb_id": "tt36823912",
-      "title": "The Child",
-      "year": 2026,
-      "poster": "https://live.metahub.space/poster/small/tt36823912/img",
-      "background": "https://live.metahub.space/background/medium/tt36823912/img",
-      "genres": [
-        "Drama"
-      ],
-      "rating": 6.2,
-      "description": "The story of Mariaje and Nicasio, the mother and grandfather of one of the children who died in a gas explosion in a town in the Basque Country in October 1980. On a journey marked by unexpected emotions, Mariaje and Nicasio search for - and find - their own unique way to overcome their loss.",
-      "runtime": null,
-      "cast_list": [
-        "Belén Cuesta",
-        "Karra Elejalde",
-        "Pep Ambròs"
-      ],
-      "director": [
-        "Mariano Barroso"
-      ],
-      "published_at": "2026-11-27T11:07:53+00:00",
-      "discovered_at": "2026-11-27 12:00:05",
-      "updated_at": "2026-11-27 12:00:05"
-    },
-    {
-      "imdb_id": "tt27419420",
-      "title": "Street Fighter",
-      "year": 2026,
-      "poster": "https://images.metahub.space/poster/small/tt27419420/img",
-      "background": "https://images.metahub.space/background/medium/tt27419420/img",
-      "genres": [
-        "Action"
-      ],
-      "rating": 6.2,
-      "description": "Street Fighters Ryu and Ken reunite when Chun-Li recruits them for the World Warrior Tournament. As they face a hidden conspiracy, they must confront each other and their past-or face destruction.",
-      "runtime": "120 min",
-      "cast_list": [
-        "Noah Centineo",
-        "Andrew Koji",
-        "Callina Liang"
-      ],
-      "director": [
-        "Kitao Sakurai"
-      ],
-      "published_at": "2026-11-26T19:01:21+00:00",
-      "discovered_at": "2026-12-01 18:00:05",
-      "updated_at": "2026-12-01 18:00:05"
     }
   ]
 }
