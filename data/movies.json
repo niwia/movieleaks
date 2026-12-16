@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-15T07:09:01.303785+00:00",
+  "updated_at": "2026-12-16T03:16:44.971264+00:00",
   "movies": [
+    {
+      "imdb_id": "tt13652154",
+      "title": "Mouse",
+      "year": "2026",
+      "poster": "https://live.metahub.space/poster/small/tt13652154/img",
+      "background": "https://live.metahub.space/background/medium/tt13652154/img",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "rating": 7.9,
+      "description": "In 2002 Arkansas, Callie and Minnie’s friendship is suddenly upended the summer before their senior year of high school. Left rudderless without her best friend, Minnie forms a complicated bond with Callie’s mother.",
+      "runtime": "120 min",
+      "cast_list": [
+        "Sophie Okonedo",
+        "Katherine Mallen Kupferer",
+        "Chloe Coleman"
+      ],
+      "director": [
+        "Kelly O'Sullivan",
+        "Alex Thompson"
+      ],
+      "published_at": "2026-12-15T15:32:48+00:00",
+      "discovered_at": "2026-12-16T03:16:44.292892+00:00"
+    },
+    {
+      "imdb_id": "tt42192423",
+      "title": "You Can't Leave",
+      "year": "2026",
+      "poster": "https://live.metahub.space/poster/small/tt42192423/img",
+      "background": "https://live.metahub.space/background/medium/tt42192423/img",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "rating": 6.6,
+      "description": "Searching for a missing friend, a group enters a dark forest and discovers an abandoned cabin concealing an ancient evil. As night falls, they must survive the shadows and uncover the truth before it is too late.",
+      "runtime": "99 min",
+      "cast_list": [
+        "Spencer Boldman",
+        "Paola Andino",
+        "Taylor Murphy"
+      ],
+      "director": [
+        "Scott Windhauser"
+      ],
+      "published_at": "2026-12-15T11:28:39+00:00",
+      "discovered_at": "2026-12-16T03:16:44.292892+00:00"
+    },
     {
       "imdb_id": "tt17055444",
       "title": "Hershey",
@@ -1211,56 +1261,6 @@
       "published_at": "2026-11-26T19:01:21+00:00",
       "discovered_at": "2026-12-01 18:00:05",
       "updated_at": "2026-12-01 18:00:05"
-    },
-    {
-      "imdb_id": "tt40311603",
-      "title": "Ghosts: The Possession of Button House",
-      "year": 2026,
-      "poster": "https://images.metahub.space/poster/small/tt40311603/img",
-      "background": "https://images.metahub.space/background/medium/tt40311603/img",
-      "genres": [
-        "Comedy",
-        "Fantasy"
-      ],
-      "rating": null,
-      "description": "",
-      "runtime": "97 min",
-      "cast_list": [
-        "Lolly Adefope",
-        "Sidhant Anand",
-        "Mathew Baynton"
-      ],
-      "director": [
-        "Simon Hynd"
-      ],
-      "published_at": "2026-11-26T04:44:28+00:00",
-      "discovered_at": "2026-11-27 09:27:00",
-      "updated_at": "2026-11-27 09:27:00"
-    },
-    {
-      "imdb_id": "tt35667902",
-      "title": "The Weed Eaters",
-      "year": 2026,
-      "poster": "https://live.metahub.space/poster/small/tt35667902/img",
-      "background": "https://live.metahub.space/background/medium/tt35667902/img",
-      "genres": [
-        "Horror",
-        "Comedy"
-      ],
-      "rating": 5.2,
-      "description": "When a group of friends accidentally commits murder after smoking abandoned marijuana in remote New Zealand, the drug's cannibalistic side effects force them to keep smoking to devour the evidence, triggering a paranoid struggle for survival as their food supply dwindles.",
-      "runtime": "81 min",
-      "cast_list": [
-        "Alice May Connolly",
-        "Finnius Teppett",
-        "Annabel Kean"
-      ],
-      "director": [
-        "Callum Devlin"
-      ],
-      "published_at": "2026-11-26T04:33:51+00:00",
-      "discovered_at": "2026-11-27 09:27:01",
-      "updated_at": "2026-11-27 09:27:01"
     }
   ]
 }
