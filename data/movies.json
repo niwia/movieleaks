@@ -1,6 +1,27 @@
 {
-  "updated_at": "2026-12-18T07:25:06.582469+00:00",
+  "updated_at": "2026-12-18T14:28:43.957125+00:00",
   "movies": [
+    {
+      "imdb_id": "tt18270542",
+      "title": "Ray Gunn",
+      "year": "2026",
+      "poster": "https://images.metahub.space/poster/small/tt18270542/img",
+      "background": "https://images.metahub.space/background/medium/tt18270542/img",
+      "genres": [
+        "Animation",
+        "Family",
+        "Sci-Fi"
+      ],
+      "rating": null,
+      "description": "The film is a passion project of Bird's that he's being trying to make for nearly 30 years. Originally created alongside Matthew Robbins, it's reportedly the story of the last human private detective, Raymund Gunn, in a future wor...",
+      "runtime": "120 min",
+      "cast_list": [],
+      "director": [
+        "Brad Bird"
+      ],
+      "published_at": "2026-12-18T08:20:30+00:00",
+      "discovered_at": "2026-12-18T14:28:43.913456+00:00"
+    },
     {
       "imdb_id": "tt30057115",
       "title": "Killing Castro",
@@ -1222,30 +1243,6 @@
       "published_at": "2026-11-30T11:32:55+00:00",
       "discovered_at": "2026-11-30 12:00:04",
       "updated_at": "2026-11-30 12:00:04"
-    },
-    {
-      "imdb_id": "tt31952617",
-      "title": "This Is How the World Ends",
-      "year": 2026,
-      "poster": "https://live.metahub.space/poster/small/tt31952617/img",
-      "background": "https://live.metahub.space/background/medium/tt31952617/img",
-      "genres": [
-        "Science Fiction"
-      ],
-      "rating": null,
-      "description": "When a war breaks out between humanity and the AI Machine States, the world is thrown into a state of confusion.",
-      "runtime": "90 min",
-      "cast_list": [
-        "Frances Sholto-Douglas",
-        "Sean Cameron Michael",
-        "Ryan Kruger"
-      ],
-      "director": [
-        "Robert dos Santos"
-      ],
-      "published_at": "2026-11-29T13:41:38+00:00",
-      "discovered_at": "2026-11-29 14:00:05",
-      "updated_at": "2026-11-29 14:00:05"
     }
   ]
 }
