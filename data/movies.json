@@ -1,6 +1,77 @@
 {
-  "updated_at": "2026-12-16T22:49:00.466460+00:00",
+  "updated_at": "2026-12-18T07:25:06.582469+00:00",
   "movies": [
+    {
+      "imdb_id": "tt30057115",
+      "title": "Killing Castro",
+      "year": "2026",
+      "poster": "https://live.metahub.space/poster/small/tt30057115/img",
+      "background": "https://live.metahub.space/background/medium/tt30057115/img",
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "rating": 7.1,
+      "description": "In 1960, Fidel Castro comes to America to speak at the UN. He is invited by Malcolm X to stay in Harlem at the famous Hotel Theresa. Unsure of his intentions, the FBI, CIA and the Mafia, all attempt to eliminate him by any means necessary.",
+      "runtime": "113 min",
+      "cast_list": [
+        "Diego Boneta",
+        "Xolo Maridueña",
+        "KiKi Layne"
+      ],
+      "director": [
+        "Eif Rivera"
+      ],
+      "published_at": "2026-12-18T05:24:32+00:00",
+      "discovered_at": "2026-12-18T07:25:04.574586+00:00"
+    },
+    {
+      "imdb_id": "tt46055956",
+      "title": "Back to the Beginning: Ozzy's Final Bow",
+      "year": "2026",
+      "poster": "https://live.metahub.space/poster/small/tt46055956/img",
+      "background": "https://live.metahub.space/background/medium/tt46055956/img",
+      "genres": [
+        "Music",
+        "Documentary"
+      ],
+      "rating": 9.0,
+      "description": "A powerful return to roots, this concert captures Black Sabbath in peak form - reuniting to deliver classic hits with raw energy and legendary precision.",
+      "runtime": "147 min",
+      "cast_list": [
+        "Ozzy Osbourne",
+        "Tony Iommi",
+        "Geezer Butler"
+      ],
+      "director": [
+        "Ben Wainwright-Pearce"
+      ],
+      "published_at": "2026-12-18T02:28:12+00:00",
+      "discovered_at": "2026-12-18T07:25:04.574586+00:00"
+    },
+    {
+      "imdb_id": "tt38773219",
+      "title": "Ebenezer: A Christmas Carol",
+      "year": "2026",
+      "poster": "https://images.metahub.space/poster/small/tt38773219/img",
+      "background": "https://images.metahub.space/background/medium/tt38773219/img",
+      "genres": [
+        "Fantasy"
+      ],
+      "rating": null,
+      "description": "A thrilling ghost story set in Dickens' London, following one man's supernatural journey to face his past, present and future as he fights for a second chance at redemption.",
+      "runtime": "115 min",
+      "cast_list": [
+        "Johnny Depp",
+        "Sam Claflin",
+        "Daisy Ridley"
+      ],
+      "director": [
+        "Ti West"
+      ],
+      "published_at": "2026-12-18T01:09:25+00:00",
+      "discovered_at": "2026-12-18T07:25:04.574586+00:00"
+    },
     {
       "imdb_id": "tt27988879",
       "title": "Ramayana",
@@ -1175,84 +1246,6 @@
       "published_at": "2026-11-29T13:41:38+00:00",
       "discovered_at": "2026-11-29 14:00:05",
       "updated_at": "2026-11-29 14:00:05"
-    },
-    {
-      "imdb_id": "tt14119302",
-      "title": "Hot Spot",
-      "year": 2026,
-      "poster": "https://images.metahub.space/poster/small/tt14119302/img",
-      "background": "https://images.metahub.space/background/medium/tt14119302/img",
-      "genres": [
-        "Action",
-        "Crime",
-        "Drama"
-      ],
-      "rating": 4.6,
-      "description": "As a private eye investigates a murder in a future world of sentient A.I., his identity and marriage suffer a hypnotic meltdown.",
-      "runtime": "101 min",
-      "cast_list": [
-        "Andrzej Konopka",
-        "Noomi Rapace",
-        "Reika Kirishima"
-      ],
-      "director": [
-        "Agnieszka Smoczynska"
-      ],
-      "published_at": "2026-11-28T20:23:35+00:00",
-      "discovered_at": "2026-11-28 22:00:05",
-      "updated_at": "2026-11-28 22:00:05"
-    },
-    {
-      "imdb_id": "tt34890576",
-      "title": "Clayface",
-      "year": 2026,
-      "poster": "https://images.metahub.space/poster/small/tt34890576/img",
-      "background": "https://images.metahub.space/background/medium/tt34890576/img",
-      "genres": [
-        "Horror",
-        "Sci-Fi",
-        "Thriller"
-      ],
-      "rating": 7.5,
-      "description": "Rising Hollywood star Matt Hagen descends into a horrifying revenge-filled monster when scientific ambition strips him of his identity and humanity.",
-      "runtime": "109 min",
-      "cast_list": [
-        "Tom Rhys Harries",
-        "Tim Faraday",
-        "Naomi Todd"
-      ],
-      "director": [
-        "James Watkins"
-      ],
-      "published_at": "2026-11-28T17:58:26+00:00",
-      "discovered_at": "2026-11-28 18:00:04",
-      "updated_at": "2026-11-28 18:00:04"
-    },
-    {
-      "imdb_id": "tt33382323",
-      "title": "The Holy Boy",
-      "year": 2025,
-      "poster": "https://live.metahub.space/poster/small/tt33382323/img",
-      "background": "https://live.metahub.space/background/medium/tt33382323/img",
-      "genres": [
-        "Thriller",
-        "Drama",
-        "Fantasy"
-      ],
-      "rating": 6.5,
-      "description": "A PE teacher moves to a isolated mountain village where the people appear to live in unshakeable serenity, but soon stumbles across a disturbing ritual. Once a week, the locals are freed of their pain by a lonely boy born with the power to heal one's soul just by hugging them. Trying to rescue him from this madness, the man unleashes his dark side.",
-      "runtime": "122 min",
-      "cast_list": [
-        "Michele Riondino",
-        "Giulio Feltri",
-        "Paolo Pierobon"
-      ],
-      "director": [
-        "Paolo Strippoli"
-      ],
-      "published_at": "2026-11-28T11:29:58+00:00",
-      "discovered_at": "2026-11-28 12:00:04",
-      "updated_at": "2026-11-28 12:00:04"
     }
   ]
 }
