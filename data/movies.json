@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-18T14:28:43.957125+00:00",
+  "updated_at": "2026-12-19T07:06:46.216730+00:00",
   "movies": [
+    {
+      "imdb_id": "tt2321555",
+      "title": "The Cat in the Hat",
+      "year": "2026",
+      "poster": "https://images.metahub.space/poster/small/tt2321555/img",
+      "background": "https://images.metahub.space/background/medium/tt2321555/img",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "rating": 6.7,
+      "description": "Meet the Cat in the Hat you don't know in an all-new, epic adventure where mischief, magic and mayhem reign supreme.",
+      "runtime": "108 min",
+      "cast_list": [
+        "Bill Hader",
+        "Xochitl Gomez",
+        "Tiago Martinez"
+      ],
+      "director": [
+        "Alessandro Carloni",
+        "Erica Rivinoja"
+      ],
+      "published_at": "2026-12-19T01:04:43+00:00",
+      "discovered_at": "2026-12-19T07:06:46.171116+00:00"
+    },
     {
       "imdb_id": "tt18270542",
       "title": "Ray Gunn",
@@ -1217,32 +1243,6 @@
       "published_at": "2026-11-30T15:04:11+00:00",
       "discovered_at": "2026-11-30 16:00:05",
       "updated_at": "2026-11-30 16:00:05"
-    },
-    {
-      "imdb_id": "tt28535715",
-      "title": "Whalefall",
-      "year": 2026,
-      "poster": "https://images.metahub.space/poster/small/tt28535715/img",
-      "background": "https://images.metahub.space/background/medium/tt28535715/img",
-      "genres": [
-        "Adventure",
-        "Drama",
-        "Horror"
-      ],
-      "rating": null,
-      "description": "Follows a scuba diver who, while looking for his father's remains, is swallowed by an 80-foot, 60-ton sperm whale and has just one hour to get out before his oxygen runs out.",
-      "runtime": "106 min",
-      "cast_list": [
-        "Josh Brolin",
-        "Elisabeth Shue",
-        "Emily Rudd"
-      ],
-      "director": [
-        "Brian Duffield"
-      ],
-      "published_at": "2026-11-30T11:32:55+00:00",
-      "discovered_at": "2026-11-30 12:00:04",
-      "updated_at": "2026-11-30 12:00:04"
     }
   ]
 }
