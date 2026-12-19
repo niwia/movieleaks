@@ -2,8 +2,8 @@ name: Scrape r/movieleaks
 
 on:
   schedule:
-    # Run every 2 hours
-    - cron: "0 */2 * * *"
+    # Run every 15 minutes
+    - cron: "*/15 * * * *"
   workflow_dispatch:
 
 permissions:
