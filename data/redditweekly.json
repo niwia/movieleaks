@@ -1,13 +1,29 @@
 {
-  "updated_at": "2026-12-13T09:46:48.140050+00:00",
+  "updated_at": "2026-12-19T14:33:02.280698+00:00",
   "weeks": [
+    "Week of December 11, 2026",
     "Week of December 4, 2026",
     "Week of November 27, 2026",
     "Week of November 20, 2026",
-    "Week of November 13, 2026",
-    "Week of November 6, 2026"
+    "Week of November 13, 2026"
   ],
   "shows_by_week": {
+    "Week of December 11, 2026": [
+      {
+        "show_title": "Nocturne",
+        "imdb_id": "tt26598805",
+        "network": "Apple TV",
+        "mentions": 13,
+        "rank": 1
+      },
+      {
+        "show_title": "The Gilded Age",
+        "imdb_id": "tt4406178",
+        "network": "HBO",
+        "mentions": 10,
+        "rank": 2
+      }
+    ],
     "Week of December 4, 2026": [
       {
         "show_title": "The Lowdown",
@@ -154,29 +170,6 @@
         "network": "Paramount+",
         "mentions": 10,
         "rank": 5
-      }
-    ],
-    "Week of November 6, 2026": [
-      {
-        "show_title": "The Lord of the Rings: The Rings of Power",
-        "imdb_id": "tt7631058",
-        "network": "Prime Video",
-        "mentions": 12,
-        "rank": 1
-      },
-      {
-        "show_title": "The Diplomat",
-        "imdb_id": "tt17491088",
-        "network": "Netflix",
-        "mentions": 10,
-        "rank": 2
-      },
-      {
-        "show_title": "Nocturne",
-        "imdb_id": "tt26598805",
-        "network": "Apple TV",
-        "mentions": 10,
-        "rank": 3
       }
     ]
   }
