@@ -1,0 +1,41 @@
+name: Scrape Reddit Weekly TV
+
+on:
+  schedule:
+    # Run every Saturday at 06:30 UTC
+    - cron: "30 6 * * 6"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run Reddit Weekly scraper
+        env:
+          REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
+          REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
+          REDDIT_USER_AGENT: ${{ secrets.REDDIT_USER_AGENT }}
+        run: python scraper/scrape_redditweekly.py
+
+      - name: Commit updated redditweekly.json
+        run: |
+          if git diff --quiet data/redditweekly.json; then
+            echo "No changes to data/redditweekly.json"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/redditweekly.json
+          git commit -m "chore: update redditweekly.json [skip ci]"
+          git push
