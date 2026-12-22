@@ -2,12 +2,13 @@ name: Scrape r/movieleaks
 
 on:
   schedule:
-    # Run every 15 minutes
-    - cron: "*/15 * * * *"
+    # Run every 30 minutes on off-minutes (11 and 41) to avoid :00/:30 queue delays
+    - cron: "11,41 * * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   scrape:
@@ -41,4 +42,12 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/movies.json
           git commit -m "chore: update movies.json [skip ci]"
+          git pull --rebase --autostash origin main
           git push
+
+      - name: Clean up old successful workflow runs (keep latest 10)
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run list --repo "${{ github.repository }}" --workflow=scrape.yml --status success --limit 100 --json databaseId -q '.[10:][].databaseId' | xargs -r -n1 gh run delete --repo "${{ github.repository }}" || true
