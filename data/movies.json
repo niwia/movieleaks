@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-22T06:41:25.126638+00:00",
+  "updated_at": "2026-12-23T15:42:47.462306+00:00",
   "movies": [
+    {
+      "imdb_id": "tt37808582",
+      "title": "Trauma or, Monsters All",
+      "year": "2026",
+      "poster": "https://live.metahub.space/poster/small/tt37808582/img",
+      "background": "https://live.metahub.space/background/medium/tt37808582/img",
+      "genres": [
+        "Horror"
+      ],
+      "rating": 6.3,
+      "description": "An aspiring author gets more than she bargained for when she writes an article for the local paper about her small town’s dark history, prompting unwanted speculation on what monsters may lie within.",
+      "runtime": "118 min",
+      "cast_list": [
+        "Laëtitia Hollard",
+        "Aitana Doyle",
+        "Addison Timlin"
+      ],
+      "director": [
+        "Larry Fessenden"
+      ],
+      "published_at": "2026-12-23T12:29:22+00:00",
+      "discovered_at": "2026-12-23T15:42:46.787906+00:00"
+    },
+    {
+      "imdb_id": "tt36408401",
+      "title": "The Further Mis-Adventures of Cliff Booth",
+      "year": "2026",
+      "poster": "https://images.metahub.space/poster/small/tt36408401/img",
+      "background": "https://images.metahub.space/background/medium/tt36408401/img",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "rating": null,
+      "description": "Showcases more of Cliff Booth's backstory in his new role as a Hollywood fixer.",
+      "runtime": "141 min",
+      "cast_list": [
+        "Brad Pitt",
+        "Timothy Olyphant",
+        "Elizabeth Debicki"
+      ],
+      "director": [
+        "David Fincher"
+      ],
+      "published_at": "2026-12-23T08:23:41+00:00",
+      "discovered_at": "2026-12-23T15:42:46.787906+00:00"
+    },
     {
       "imdb_id": "tt31179962",
       "title": "Jimmy",
@@ -1192,56 +1240,6 @@
       "published_at": "2026-12-02T10:32:33+00:00",
       "discovered_at": "2026-12-02 12:00:05",
       "updated_at": "2026-12-02 12:00:05"
-    },
-    {
-      "imdb_id": "tt14538056",
-      "title": "The Night Driver",
-      "year": 2026,
-      "poster": "https://live.metahub.space/poster/small/tt14538056/img",
-      "background": "https://live.metahub.space/background/medium/tt14538056/img",
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "rating": 7.9,
-      "description": "Traveling salesman is desperate to return home after surviving a run-in with a psychotic killer, only to be stalked relentlessly by him across the country and framed for several murders along the way. Kirk plays Max, a struggling single Mom bartender with a dark past who has a brief encounter with the salesman which changes her life forever.",
-      "runtime": null,
-      "cast_list": [
-        "Josh Lucas",
-        "Alyssa Milano",
-        "David Arquette"
-      ],
-      "director": [
-        "Jeremy Weiss"
-      ],
-      "published_at": "2026-12-01T14:49:53+00:00",
-      "discovered_at": "2026-12-01 16:00:06",
-      "updated_at": "2026-12-01 16:00:06"
-    },
-    {
-      "imdb_id": "tt37304295",
-      "title": "Fatherland",
-      "year": 2026,
-      "poster": "https://live.metahub.space/poster/small/tt37304295/img",
-      "background": "https://live.metahub.space/background/medium/tt37304295/img",
-      "genres": [
-        "Drama",
-        "History"
-      ],
-      "rating": 7.4,
-      "description": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
-      "runtime": "82 min",
-      "cast_list": [
-        "Sandra Hüller",
-        "Hanns Zischler",
-        "August Diehl"
-      ],
-      "director": [
-        "Paweł Pawlikowski"
-      ],
-      "published_at": "2026-12-01T10:57:06+00:00",
-      "discovered_at": "2026-12-01 12:00:04",
-      "updated_at": "2026-12-01 12:00:04"
     }
   ]
 }
