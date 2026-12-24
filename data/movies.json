@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-12-23T15:42:47.462306+00:00",
+  "updated_at": "2026-12-24T16:23:25.500551+00:00",
   "movies": [
+    {
+      "imdb_id": "tt37118301",
+      "title": "Minotaur",
+      "year": "2026",
+      "poster": "https://live.metahub.space/poster/small/tt37118301/img",
+      "background": "https://live.metahub.space/background/medium/tt37118301/img",
+      "genres": [
+        "Drama",
+        "Crime",
+        "Thriller"
+      ],
+      "rating": 7.6,
+      "description": "When Gleb, a successful company director, finds himself under siege from mounting corporate pressures, an increasingly unstable world, and the discovery of his wife's affair, the collapse of his carefully ordered life accelerates toward violence.",
+      "runtime": "142 min",
+      "cast_list": [
+        "Dmitriy Mazurov",
+        "Iris Lebedeva",
+        "Varvara Shmykova"
+      ],
+      "director": [
+        "Andrei Zvyagintsev"
+      ],
+      "published_at": "2026-12-24T14:40:47+00:00",
+      "discovered_at": "2026-12-24T16:23:25.349652+00:00"
+    },
     {
       "imdb_id": "tt37808582",
       "title": "Trauma or, Monsters All",
@@ -1214,32 +1239,6 @@
       "published_at": "2026-12-02T10:33:26+00:00",
       "discovered_at": "2026-12-02 12:00:04",
       "updated_at": "2026-12-02 12:00:04"
-    },
-    {
-      "imdb_id": "tt34691287",
-      "title": "In a Holidaze",
-      "year": 2026,
-      "poster": "https://live.metahub.space/poster/small/tt34691287/img",
-      "background": "https://live.metahub.space/background/medium/tt34691287/img",
-      "genres": [
-        "Science Fiction",
-        "Romance",
-        "Comedy"
-      ],
-      "rating": null,
-      "description": "After making a romantic mistake of epic proportions, an aimless twentysomething finds herself trapped in a holiday time-loop, forced to relive the same Christmas at her family’s cabin until she discovers what truly makes her happy.",
-      "runtime": "107 min",
-      "cast_list": [
-        "Maddie Ziegler",
-        "Rob Lowe",
-        "Graham Phillips"
-      ],
-      "director": [
-        "Tiffany Paulsen"
-      ],
-      "published_at": "2026-12-02T10:32:33+00:00",
-      "discovered_at": "2026-12-02 12:00:05",
-      "updated_at": "2026-12-02 12:00:05"
     }
   ]
 }
