@@ -10,6 +10,10 @@ permissions:
   contents: write
   actions: write
 
+concurrency:
+  group: scrape-movieleaks
+  cancel-in-progress: false
+
 jobs:
   scrape:
     runs-on: ubuntu-latest
