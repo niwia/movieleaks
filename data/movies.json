@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-12-25T08:54:09.914495+00:00",
+  "updated_at": "2026-12-25T21:31:55.852619+00:00",
   "movies": [
+    {
+      "imdb_id": "tt35939341",
+      "title": "Split Rock",
+      "year": "2026",
+      "poster": "https://live.metahub.space/poster/small/tt35939341/img",
+      "background": "https://live.metahub.space/background/medium/tt35939341/img",
+      "genres": [
+        "Horror",
+        "Science Fiction",
+        "Thriller"
+      ],
+      "rating": 6.1,
+      "description": "Geologists Lauren and Ben investigate a strange anomaly discovered deep within the rocky depths of the Canadian Badlands. After unearthing an ancient force hidden in the hills, the couple must face a series of ever-intensifying horrors.",
+      "runtime": "98 min",
+      "cast_list": [
+        "Clark Backo",
+        "Drew Ray Tanner",
+        "Olivia Luccardi"
+      ],
+      "director": [
+        "Ryan Glover"
+      ],
+      "published_at": "2026-12-25T16:42:03+00:00",
+      "discovered_at": "2026-12-25T21:31:55.617129+00:00"
+    },
     {
       "imdb_id": "tt37304295",
       "title": "Fatherland",
@@ -1210,32 +1235,6 @@
       "published_at": "2026-12-02T14:32:13+00:00",
       "discovered_at": "2026-12-07 16:00:06",
       "updated_at": "2026-12-07 16:00:06"
-    },
-    {
-      "imdb_id": "tt42588704",
-      "title": "Christmas at the Kringles",
-      "year": 2026,
-      "poster": "https://live.metahub.space/poster/small/tt42588704/img",
-      "background": "https://live.metahub.space/background/medium/tt42588704/img",
-      "genres": [
-        "Action",
-        "Horror",
-        "Comedy"
-      ],
-      "rating": 4.2,
-      "description": "After moving to a quiet suburban neighborhood, the Seversons meet the Kringles, a family that celebrates Christmas year-round. When Mark, the father, discovers the Kringles' sinister yuletide intentions, he teams up with a badass Santa in a high-stakes, action-packed fight to save his family.",
-      "runtime": "100 min",
-      "cast_list": [
-        "Ron Livingston",
-        "Rachel Bilson",
-        "Rob Riggle"
-      ],
-      "director": [
-        "Kevin Lewis"
-      ],
-      "published_at": "2026-12-02T10:34:51+00:00",
-      "discovered_at": "2026-12-02 12:00:03",
-      "updated_at": "2026-12-02 12:00:03"
     }
   ]
 }
