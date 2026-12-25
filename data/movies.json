@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-24T16:23:25.500551+00:00",
+  "updated_at": "2026-12-25T08:54:09.914495+00:00",
   "movies": [
+    {
+      "imdb_id": "tt37304295",
+      "title": "Fatherland",
+      "year": "2026",
+      "poster": "https://live.metahub.space/poster/small/tt37304295/img",
+      "background": "https://live.metahub.space/background/medium/tt37304295/img",
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "rating": 7.3,
+      "description": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
+      "runtime": "82 min",
+      "cast_list": [
+        "Sandra Hüller",
+        "Hanns Zischler",
+        "August Diehl"
+      ],
+      "director": [
+        "Paweł Pawlikowski"
+      ],
+      "published_at": "2026-12-25T07:33:31+00:00",
+      "discovered_at": "2026-12-25T08:54:09.826253+00:00"
+    },
     {
       "imdb_id": "tt37118301",
       "title": "Minotaur",
@@ -1212,33 +1236,6 @@
       "published_at": "2026-12-02T10:34:51+00:00",
       "discovered_at": "2026-12-02 12:00:03",
       "updated_at": "2026-12-02 12:00:03"
-    },
-    {
-      "imdb_id": "tt16995302",
-      "title": "The Man with the Bag",
-      "year": 2026,
-      "poster": "https://live.metahub.space/poster/small/tt16995302/img",
-      "background": "https://live.metahub.space/background/medium/tt16995302/img",
-      "genres": [
-        "Fantasy",
-        "Comedy",
-        "Family",
-        "Action"
-      ],
-      "rating": null,
-      "description": "After Santa’s magic bag is stolen, he turns to his naughty list to find Vance, a thief, to help him get it back. Along with his daughter, Santa, and a group of misfits, Vance will have to pull off the greatest heist of his life to save Christmas.",
-      "runtime": null,
-      "cast_list": [
-        "Arnold Schwarzenegger",
-        "Alan Ritchson",
-        "Awkwafina"
-      ],
-      "director": [
-        "Adam Shankman"
-      ],
-      "published_at": "2026-12-02T10:33:26+00:00",
-      "discovered_at": "2026-12-02 12:00:04",
-      "updated_at": "2026-12-02 12:00:04"
     }
   ]
 }
