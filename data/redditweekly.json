@@ -1,13 +1,29 @@
 {
-  "updated_at": "2026-12-19T14:33:02.280698+00:00",
+  "updated_at": "2026-12-26T13:35:56.529706+00:00",
   "weeks": [
+    "Week of December 18, 2026",
     "Week of December 11, 2026",
     "Week of December 4, 2026",
     "Week of November 27, 2026",
-    "Week of November 20, 2026",
-    "Week of November 13, 2026"
+    "Week of November 20, 2026"
   ],
   "shows_by_week": {
+    "Week of December 18, 2026": [
+      {
+        "show_title": "Dexter",
+        "imdb_id": "tt0773262",
+        "network": "Paramount+ with Showtime",
+        "mentions": 14,
+        "rank": 1
+      },
+      {
+        "show_title": "Nocturne",
+        "imdb_id": "tt26598805",
+        "network": "Apple TV",
+        "mentions": 10,
+        "rank": 2
+      }
+    ],
     "Week of December 11, 2026": [
       {
         "show_title": "Nocturne",
@@ -133,43 +149,6 @@
         "network": "Hulu",
         "mentions": 10,
         "rank": 4
-      }
-    ],
-    "Week of November 13, 2026": [
-      {
-        "show_title": "The Lord of the Rings: The Rings of Power",
-        "imdb_id": "tt7631058",
-        "network": "Prime Video",
-        "mentions": 14,
-        "rank": 1
-      },
-      {
-        "show_title": "MobLand",
-        "imdb_id": "tt31510819",
-        "network": "Paramount+",
-        "mentions": 12,
-        "rank": 2
-      },
-      {
-        "show_title": "Slow Horses",
-        "imdb_id": "tt5875444",
-        "network": "Apple TV",
-        "mentions": 12,
-        "rank": 3
-      },
-      {
-        "show_title": "Dark Matter",
-        "imdb_id": "tt19231492",
-        "network": "Apple TV",
-        "mentions": 12,
-        "rank": 4
-      },
-      {
-        "show_title": "Dexter: Resurrection",
-        "imdb_id": "tt33043892",
-        "network": "Paramount+",
-        "mentions": 10,
-        "rank": 5
       }
     ]
   }
