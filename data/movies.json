@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-25T21:31:55.852619+00:00",
+  "updated_at": "2026-12-26T01:40:53.658279+00:00",
   "movies": [
+    {
+      "imdb_id": "tt38686316",
+      "title": "Archangel",
+      "year": "2026",
+      "poster": "https://images.metahub.space/poster/small/tt38686316/img",
+      "background": "https://images.metahub.space/background/medium/tt38686316/img",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "rating": null,
+      "description": "A weapon systems engineer and former Green Beret protects his Wyoming neighbors against a ruthless corporation threatening their rural community.",
+      "runtime": "90 min",
+      "cast_list": [
+        "Alexej Manvelov",
+        "Jim Caviezel",
+        "Garret Dillahunt"
+      ],
+      "director": [
+        "William Eubank"
+      ],
+      "published_at": "2026-12-25T23:09:48+00:00",
+      "discovered_at": "2026-12-26T01:40:53.492956+00:00"
+    },
     {
       "imdb_id": "tt35939341",
       "title": "Split Rock",
@@ -1208,33 +1232,6 @@
       "published_at": "2026-12-03T23:47:17+00:00",
       "discovered_at": "2026-12-04 00:00:03",
       "updated_at": "2026-12-04 00:00:03"
-    },
-    {
-      "imdb_id": "tt35511966",
-      "title": "La bola negra",
-      "year": 2026,
-      "poster": "https://images.metahub.space/poster/small/tt35511966/img",
-      "background": "https://images.metahub.space/background/medium/tt35511966/img",
-      "genres": [
-        "Drama",
-        "History",
-        "Musical"
-      ],
-      "rating": 7.0,
-      "description": "Explores what it means to be gay throughout different eras, focusing on \"three existences\" that are connected through themes of sexuality, desire, pain, and inheritance.",
-      "runtime": "159 min",
-      "cast_list": [
-        "Penélope Cruz",
-        "Glenn Close",
-        "Miguel Bernardeau"
-      ],
-      "director": [
-        "Javier Ambrossi",
-        "Javier Calvo"
-      ],
-      "published_at": "2026-12-02T14:32:13+00:00",
-      "discovered_at": "2026-12-07 16:00:06",
-      "updated_at": "2026-12-07 16:00:06"
     }
   ]
 }
