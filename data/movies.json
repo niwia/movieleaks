@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-26T01:40:53.658279+00:00",
+  "updated_at": "2026-12-27T09:22:34.839874+00:00",
   "movies": [
+    {
+      "imdb_id": "tt27725750",
+      "title": "Eternal Return",
+      "year": "2026",
+      "poster": "https://live.metahub.space/poster/small/tt27725750/img",
+      "background": "https://live.metahub.space/background/medium/tt27725750/img",
+      "genres": [
+        "Romance",
+        "Fantasy"
+      ],
+      "rating": 6.2,
+      "description": "In this timeless romance, Cass (Naomi Scott) is resigned to a life without love until she meets Virgil (Kit Harington), a mapmaker who charts courses to imaginary places. Their fantastical adventure through London compels Cass to choose between the past she left behind and a future she never saw coming",
+      "runtime": "115 min",
+      "cast_list": [
+        "Naomi Scott",
+        "Kit Harington",
+        "Sonoya Mizuno"
+      ],
+      "director": [
+        "Yaniv Raz"
+      ],
+      "published_at": "2026-12-27T04:29:27+00:00",
+      "discovered_at": "2026-12-27T09:22:34.643003+00:00"
+    },
     {
       "imdb_id": "tt38686316",
       "title": "Archangel",
@@ -1207,31 +1231,6 @@
       "published_at": "2026-12-04T04:05:54+00:00",
       "discovered_at": "2026-12-04 06:00:07",
       "updated_at": "2026-12-04 06:00:07"
-    },
-    {
-      "imdb_id": "tt34382912",
-      "title": "The Gallerist",
-      "year": 2026,
-      "poster": "https://live.metahub.space/poster/small/tt34382912/img",
-      "background": "https://live.metahub.space/background/medium/tt34382912/img",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "rating": 4.5,
-      "description": "Set against the glittering excess of Art Basel Miami, a desperate gallery owner conspires to pass off an accidental corpse as the centerpiece of her debut show.",
-      "runtime": "90 min",
-      "cast_list": [
-        "Natalie Portman",
-        "Jenna Ortega",
-        "Zach Galifianakis"
-      ],
-      "director": [
-        "Cathy Yan"
-      ],
-      "published_at": "2026-12-03T23:47:17+00:00",
-      "discovered_at": "2026-12-04 00:00:03",
-      "updated_at": "2026-12-04 00:00:03"
     }
   ]
 }
