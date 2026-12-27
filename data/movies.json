@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-27T09:22:34.839874+00:00",
+  "updated_at": "2026-12-27T16:35:09.729763+00:00",
   "movies": [
+    {
+      "imdb_id": "tt34966140",
+      "title": "Focker-In-Law",
+      "year": "2026",
+      "poster": "https://images.metahub.space/poster/small/tt34966140/img",
+      "background": "https://images.metahub.space/background/medium/tt34966140/img",
+      "genres": [
+        "Comedy"
+      ],
+      "rating": null,
+      "description": "A young man named Henry, son of Greg and Pam Focker, faces family chaos when he decides to marry a strong-willed woman who appears to be his complete mismatch.",
+      "runtime": "105 min",
+      "cast_list": [
+        "Robert De Niro",
+        "Ben Stiller",
+        "Beanie Feldstein"
+      ],
+      "director": [
+        "John Hamburg"
+      ],
+      "published_at": "2026-12-27T16:33:45+00:00",
+      "discovered_at": "2026-12-27T16:35:08.943080+00:00"
+    },
+    {
+      "imdb_id": "tt32359586",
+      "title": "The Unknown",
+      "year": "2026",
+      "poster": "https://live.metahub.space/poster/small/tt32359586/img",
+      "background": "https://live.metahub.space/background/medium/tt32359586/img",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Horror"
+      ],
+      "rating": 6.4,
+      "description": "David Zimmerman, almost 40, is a photographer but no one knows it. When friends drag him to a wild party, he spots a woman in the crowd and can’t take his eyes off her, he follows her… A few hours later, David wakes up: he’s in the body of the unknown woman.",
+      "runtime": "140 min",
+      "cast_list": [
+        "Léa Seydoux",
+        "Niels Schneider",
+        "Valérie Dréville"
+      ],
+      "director": [
+        "Arthur Harari"
+      ],
+      "published_at": "2026-12-27T11:02:54+00:00",
+      "discovered_at": "2026-12-27T16:35:08.943080+00:00"
+    },
     {
       "imdb_id": "tt27725750",
       "title": "Eternal Return",
@@ -1179,58 +1227,6 @@
       "published_at": "2026-12-04T11:20:28+00:00",
       "discovered_at": "2026-12-04 12:00:06",
       "updated_at": "2026-12-04 12:00:06"
-    },
-    {
-      "imdb_id": "tt27808561",
-      "title": "The Designer",
-      "year": 2026,
-      "poster": "https://live.metahub.space/poster/small/tt27808561/img",
-      "background": "https://live.metahub.space/background/medium/tt27808561/img",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "rating": null,
-      "description": "Gerry's need for an identity pushes her to join the massive multi-level marketing company, Kismetta, opening her up to a world of chaos that succumbs her to her own delusional reality.",
-      "runtime": "105 min",
-      "cast_list": [
-        "Katherine Waddell",
-        "Gina Gershon",
-        "Ethan Slater"
-      ],
-      "director": [
-        "Em Johnson"
-      ],
-      "published_at": "2026-12-04T05:41:35+00:00",
-      "discovered_at": "2026-12-04 06:00:05",
-      "updated_at": "2026-12-04 06:00:05"
-    },
-    {
-      "imdb_id": "tt27733119",
-      "title": "DreamQuil",
-      "year": 2026,
-      "poster": "https://live.metahub.space/poster/small/tt27733119/img",
-      "background": "https://live.metahub.space/background/medium/tt27733119/img",
-      "genres": [
-        "Horror",
-        "Mystery",
-        "Science Fiction",
-        "Thriller"
-      ],
-      "rating": 5.0,
-      "description": "In a near future where poor air quality forces people into virtual lives, a dissatisfied mother joins a digital wellness retreat, only to return home and discover that a robotic replacement has taken her place, leading to a sinister mystery.",
-      "runtime": "89 min",
-      "cast_list": [
-        "Elizabeth Banks",
-        "Juliette Lewis",
-        "Kathryn Newton"
-      ],
-      "director": [
-        "Alex Prager"
-      ],
-      "published_at": "2026-12-04T04:05:54+00:00",
-      "discovered_at": "2026-12-04 06:00:07",
-      "updated_at": "2026-12-04 06:00:07"
     }
   ]
 }
