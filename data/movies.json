@@ -1,6 +1,55 @@
 {
-  "updated_at": "2026-12-27T16:35:09.729763+00:00",
+  "updated_at": "2026-12-28T00:56:25.334907+00:00",
   "movies": [
+    {
+      "imdb_id": "tt32558705",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "year": "2026",
+      "poster": "https://images.metahub.space/poster/small/tt32558705/img",
+      "background": "https://images.metahub.space/background/medium/tt32558705/img",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "rating": 7.6,
+      "description": "Revisit the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "runtime": "159 min",
+      "cast_list": [
+        "Joseph Zada",
+        "Jesse Plemons",
+        "Ralph Fiennes"
+      ],
+      "director": [
+        "Francis Lawrence"
+      ],
+      "published_at": "2026-12-28T00:31:30+00:00",
+      "discovered_at": "2026-12-28T00:56:24.642639+00:00"
+    },
+    {
+      "imdb_id": "tt31450459",
+      "title": "Digger",
+      "year": "2026",
+      "poster": "https://images.metahub.space/poster/small/tt31450459/img",
+      "background": "https://images.metahub.space/background/medium/tt31450459/img",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "rating": null,
+      "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+      "runtime": "129 min",
+      "cast_list": [
+        "Tom Cruise",
+        "Riz Ahmed",
+        "Aetheria Angel"
+      ],
+      "director": [
+        "Alejandro G. Iñárritu"
+      ],
+      "published_at": "2026-12-27T23:41:54+00:00",
+      "discovered_at": "2026-12-28T00:56:24.642639+00:00"
+    },
     {
       "imdb_id": "tt34966140",
       "title": "Focker-In-Law",
@@ -1177,56 +1226,6 @@
       "published_at": "2026-12-05T22:31:33+00:00",
       "discovered_at": "2026-12-06 00:00:05",
       "updated_at": "2026-12-06 00:00:05"
-    },
-    {
-      "imdb_id": "tt48503221",
-      "title": "Diary of a Wimpy Kid Christmas: The Getaway",
-      "year": 2026,
-      "poster": "https://live.metahub.space/poster/small/tt48503221/img",
-      "background": "https://live.metahub.space/background/medium/tt48503221/img",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Family"
-      ],
-      "rating": null,
-      "description": "With the stress of the holidays fast approaching, the Heffley family—to Greg's dismay—makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it's cracked up to be.",
-      "runtime": "90 min",
-      "cast_list": [
-        "Jacob Isaac Peterson",
-        "Chris Diamantopoulos",
-        "Erica Cerra"
-      ],
-      "director": [
-        "Matt Danner"
-      ],
-      "published_at": "2026-12-04T15:37:12+00:00",
-      "discovered_at": "2026-12-04 16:00:05",
-      "updated_at": "2026-12-04 16:00:05"
-    },
-    {
-      "imdb_id": "tt23130254",
-      "title": "Long Day's Journey into Night",
-      "year": 2026,
-      "poster": "https://live.metahub.space/poster/small/tt23130254/img",
-      "background": "https://live.metahub.space/background/medium/tt23130254/img",
-      "genres": [
-        "Drama"
-      ],
-      "rating": 6.9,
-      "description": "Over the course of a day, a married couple, Mary and James Tyrone, and their two sons, Jamie and Edmund, grapple with Mary's morphine addiction and confront each other over the past in a series of emotionally tense and volatile exchanges.",
-      "runtime": "109 min",
-      "cast_list": [
-        "Jessica Lange",
-        "Ed Harris",
-        "Ben Foster"
-      ],
-      "director": [
-        "Jonathan Kent"
-      ],
-      "published_at": "2026-12-04T11:20:28+00:00",
-      "discovered_at": "2026-12-04 12:00:06",
-      "updated_at": "2026-12-04 12:00:06"
     }
   ]
 }
