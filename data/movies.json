@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-28T00:56:25.334907+00:00",
+  "updated_at": "2026-12-31T00:38:32.231952+00:00",
   "movies": [
+    {
+      "imdb_id": "tt43704183",
+      "title": "They're Here",
+      "year": "2026",
+      "poster": "https://live.metahub.space/poster/small/tt43704183/img",
+      "background": "https://live.metahub.space/background/medium/tt43704183/img",
+      "genres": [
+        "Documentary"
+      ],
+      "rating": 6.1,
+      "description": "Edén Villa (pseudonym) narrates the horror of traveling to work while attempting to evade ICE in Minneapolis, Minnesota during \"Operation Metro Surge,\" when ICE agents seized thousands of immigrants from their homes and vehicles, and federal agents killed Renée Good and Alex Pretti.",
+      "runtime": "25 min",
+      "cast_list": [],
+      "director": [
+        "Laura Poitras",
+        "Rachel Lauren Mueller"
+      ],
+      "published_at": "2026-12-30T23:54:19+00:00",
+      "discovered_at": "2026-12-31T00:38:32.005785+00:00"
+    },
     {
       "imdb_id": "tt32558705",
       "title": "The Hunger Games: Sunrise on the Reaping",
@@ -1202,30 +1222,6 @@
       "published_at": "2026-12-07T12:05:40+00:00",
       "discovered_at": "2026-12-07 14:00:07",
       "updated_at": "2026-12-07 14:00:07"
-    },
-    {
-      "imdb_id": "tt19499670",
-      "title": "Merry Christmas Aubrey Flint",
-      "year": 2026,
-      "poster": "https://live.metahub.space/poster/small/tt19499670/img",
-      "background": "https://live.metahub.space/background/medium/tt19499670/img",
-      "genres": [
-        "Comedy"
-      ],
-      "rating": 7.3,
-      "description": "An amateur production of A Christmas Carol at a retirement home is reluctantly directed by reclusive man on community service.",
-      "runtime": "98 min",
-      "cast_list": [
-        "John Bradley",
-        "Celia Imrie",
-        "Sophia Di Martino"
-      ],
-      "director": [
-        "Jack Spring"
-      ],
-      "published_at": "2026-12-05T22:31:33+00:00",
-      "discovered_at": "2026-12-06 00:00:05",
-      "updated_at": "2026-12-06 00:00:05"
     }
   ]
 }
