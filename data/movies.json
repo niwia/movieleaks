@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-31T15:41:17.477775+00:00",
+  "updated_at": "2026-12-31T21:50:13.675789+00:00",
   "movies": [
+    {
+      "imdb_id": "tt40001182",
+      "title": "Effi o Blaenau",
+      "year": "2026",
+      "poster": "https://live.metahub.space/poster/small/tt40001182/img",
+      "background": "https://live.metahub.space/background/medium/tt40001182/img",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 7.9,
+      "description": "Hard-partying young woman Effi lives in rural Wales, whose life largely revolves around drinking vodka with her friends and eating instant noodles to cure her subsequent hangovers – until her life suddenly changes dramatically.",
+      "runtime": "90 min",
+      "cast_list": [
+        "Leisa Gwenllian",
+        "Tom Rhys Harries",
+        "Owen Alun"
+      ],
+      "director": [
+        "Marc Evans"
+      ],
+      "published_at": "2026-12-31T17:33:30+00:00",
+      "discovered_at": "2026-12-31T21:50:11.894532+00:00"
+    },
+    {
+      "imdb_id": "tt43515101",
+      "title": "All Wishes Come True!",
+      "year": "2026",
+      "poster": "https://images.metahub.space/poster/small/tt43515101/img",
+      "background": "https://images.metahub.space/background/medium/tt43515101/img",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "rating": 8.0,
+      "description": "Eight grassroot mortals use their street smarts and hilarious schemes to defy powerful gods, earning their title as the \"Eight Immortals.\"",
+      "runtime": "143 min",
+      "cast_list": [
+        "Hao Chen",
+        "Yuze Han",
+        "Yunqi Zhang"
+      ],
+      "director": [
+        "Zhengyang Mu"
+      ],
+      "published_at": "2026-12-31T17:29:04+00:00",
+      "discovered_at": "2026-12-31T21:50:11.894532+00:00"
+    },
     {
       "imdb_id": "tt11445200",
       "title": "Onwards and Sideways",
@@ -1170,56 +1218,6 @@
       "published_at": "2026-12-07T21:07:09+00:00",
       "discovered_at": "2026-12-07 22:00:06",
       "updated_at": "2026-12-07 22:00:06"
-    },
-    {
-      "imdb_id": "tt14371256",
-      "title": "Klara and the Sun",
-      "year": 2026,
-      "poster": "https://live.metahub.space/poster/small/tt14371256/img",
-      "background": "https://live.metahub.space/background/medium/tt14371256/img",
-      "genres": [
-        "Science Fiction",
-        "Drama"
-      ],
-      "rating": 6.4,
-      "description": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
-      "runtime": "116 min",
-      "cast_list": [
-        "Jenna Ortega",
-        "Amy Adams",
-        "Mia Tharia"
-      ],
-      "director": [
-        "Taika Waititi"
-      ],
-      "published_at": "2026-12-07T12:51:58+00:00",
-      "discovered_at": "2026-12-07 14:00:05",
-      "updated_at": "2026-12-07 14:00:05"
-    },
-    {
-      "imdb_id": "tt35340614",
-      "title": "The Blue Trail",
-      "year": 2025,
-      "poster": "https://images.metahub.space/poster/small/tt35340614/img",
-      "background": "https://images.metahub.space/background/medium/tt35340614/img",
-      "genres": [
-        "Drama",
-        "Sci-Fi"
-      ],
-      "rating": 7.0,
-      "description": "To maximize economic productivity, the Brazilian government orders elderly people to move to remote housing colonies. A 77-year-old woman refuses and embarks on a journey through the Amazon that will change her destiny forever.",
-      "runtime": "86 min",
-      "cast_list": [
-        "Denise Weinberg",
-        "Rodrigo Santoro",
-        "Miriam Socarras"
-      ],
-      "director": [
-        "Gabriel Mascaro"
-      ],
-      "published_at": "2026-12-07T12:45:08+00:00",
-      "discovered_at": "2026-12-07 14:00:06",
-      "updated_at": "2026-12-07 14:00:06"
     }
   ]
 }
