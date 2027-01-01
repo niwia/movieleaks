@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-31T21:50:13.675789+00:00",
+  "updated_at": "2027-01-01T10:11:33.813021+00:00",
   "movies": [
+    {
+      "imdb_id": "tt21357150",
+      "title": "Avengers: Doomsday",
+      "year": "2026",
+      "poster": "https://images.metahub.space/poster/small/tt21357150/img",
+      "background": "https://images.metahub.space/background/medium/tt21357150/img",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "rating": 6.9,
+      "description": "Heroes from three different worlds must unite when they're thrust together to confront a catastrophic danger that could destroy everything they know.",
+      "runtime": "152 min",
+      "cast_list": [
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Chris Hemsworth"
+      ],
+      "director": [
+        "Anthony Russo",
+        "Joe Russo"
+      ],
+      "published_at": "2027-01-01T06:03:58+00:00",
+      "discovered_at": "2027-01-01T10:11:33.757515+00:00"
+    },
     {
       "imdb_id": "tt40001182",
       "title": "Effi o Blaenau",
@@ -1196,28 +1222,6 @@
       "published_at": "2026-12-08T05:29:48+00:00",
       "discovered_at": "2026-12-08 06:00:05",
       "updated_at": "2026-12-08 06:00:05"
-    },
-    {
-      "imdb_id": "tt36870674",
-      "title": "A Simple Soldier",
-      "year": 2025,
-      "poster": "https://live.metahub.space/poster/small/tt36870674/img",
-      "background": "https://live.metahub.space/background/medium/tt36870674/img",
-      "genres": [
-        "Documentary",
-        "War"
-      ],
-      "rating": 8.1,
-      "description": "Award-winning Ukrainian filmmaker and cinematographer Artem Ryzhykov transforms into a hardened professional soldier as he navigates the confusion, chaos, heartache and reality of modern warfare.",
-      "runtime": "96 min",
-      "cast_list": [],
-      "director": [
-        "Artem Ryzhykov",
-        "Juan Camilo Cruz"
-      ],
-      "published_at": "2026-12-07T21:07:09+00:00",
-      "discovered_at": "2026-12-07 22:00:06",
-      "updated_at": "2026-12-07 22:00:06"
     }
   ]
 }
